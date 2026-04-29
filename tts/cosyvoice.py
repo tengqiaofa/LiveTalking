@@ -12,6 +12,8 @@ from registry import register
 # 当前实现是“请求远端流式音频 -> 每段重采样到 16k -> 切成 20ms 音频块”。
 @register("tts", "cosyvoice")
 class CosyVoiceTTS(BaseTTS):
+    # CosyVoice is wired as a remote HTTP backend that streams synthesized
+    # audio chunks back to the local avatar runtime.
     def txt_to_audio(self,msg:tuple[str, dict]):
         text,textevent = msg
         ref_file = textevent.get('tts', {}).get('ref_file',self.opt.REF_FILE)
@@ -57,6 +59,8 @@ class CosyVoiceTTS(BaseTTS):
             logger.exception('cosyvoice')
 
     def stream_tts(self,audio_stream,msg:tuple[str, dict]):
+        # Remote chunks arrive at 24kHz PCM, so we resample and rechunk them
+        # into the common 16kHz / 20ms format used everywhere else.
         text,textevent = msg
         first = True
         for chunk in audio_stream:

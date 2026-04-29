@@ -16,6 +16,8 @@ from registry import register
 # 这类实现对接平台时很常见：本地只保留统一接口，具体协议细节封装在 provider 内部。
 @register("tts", "doubao")
 class DoubaoTTS(BaseTTS):
+    # Doubao is integrated through a provider-specific WebSocket binary protocol,
+    # while still exposing the same local txt_to_audio contract as other backends.
     def __init__(self, opt, parent):
         super().__init__(opt, parent)
         # 从环境变量中读取火山引擎鉴权参数。
@@ -120,6 +122,8 @@ class DoubaoTTS(BaseTTS):
         )
 
     async def stream_tts(self, audio_stream, msg:tuple[str, dict]):
+        # Incoming PCM payloads are packetized into the common 20ms rhythm used
+        # by the rest of the avatar runtime.
         text, textevent = msg
         first = True
         last_stream = np.array([],dtype=np.float32)

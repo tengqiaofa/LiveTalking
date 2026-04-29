@@ -11,6 +11,8 @@ from registry import register
 # XTTS 的特点是先根据参考音频克隆出 speaker，再进行流式合成。
 @register("tts", "xtts")
 class XTTS(BaseTTS):
+    # XTTS performs a one-time speaker clone step first, then reuses that
+    # speaker embedding for subsequent streaming synthesis requests.
     def __init__(self, opt, parent):
         super().__init__(opt,parent)
         self.speaker = self.get_speaker(opt.REF_FILE, opt.TTS_SERVER)
@@ -29,6 +31,8 @@ class XTTS(BaseTTS):
         )
 
     def get_speaker(self,ref_audio,server_url):
+        # Speaker cloning is separated from synthesis so repeated requests do
+        # not have to upload and analyze the reference audio every time.
         # 第一步先把参考音频上传给 XTTS 服务，换回 speaker embedding/配置。
         files = {"wav_file": ("reference.wav", open(ref_audio, "rb"))}
         response = requests.post(f"{server_url}/clone_speaker", files=files)

@@ -8,6 +8,7 @@ import asyncio
 from aiohttp import web
 
 from utils.logger import logger
+from tts.voice_profile_store import VoiceProfileRegistry
 
 
 # ─── 路由工具函数 ──────────────────────────────────────────────────────────
@@ -58,6 +59,8 @@ async def human(request):
 
         datainfo = {}
         if params.get('tts'):  # tts 参数透传（voice, emotion 等）
+            # Keep the route layer thin. Request-level TTS normalization
+            # happens inside BaseTTS so all providers share one contract.
             # tts 子参数不会在这里解析，而是一路透传给具体 TTS 插件。
             datainfo['tts'] = params.get('tts')
 
@@ -162,9 +165,38 @@ async def is_speaking(request):
     return json_ok(data=avatar_session.is_speaking())
 
 
+async def list_voices(request):
+    """列出当前 TTS 可用音色"""
+    try:
+        sessionid = request.query.get('sessionid', '0')
+        # Prefer the active session's TTS instance so the frontend sees
+        # the same resolved voice list that runtime is using.
+        avatar_session = get_session(request, sessionid)
+        if avatar_session is not None and hasattr(avatar_session, 'tts') and hasattr(avatar_session.tts, 'list_voice_profiles'):
+            profiles = avatar_session.tts.list_voice_profiles()
+        else:
+            profiles = VoiceProfileRegistry().list_profiles("gpt-sovits")
+        data = []
+        for profile in profiles:
+            data.append({
+                "id": profile.get("id"),
+                "display_name": profile.get("display_name", profile.get("id")),
+                "description": profile.get("description", ""),
+                "language": (profile.get("tts") or {}).get("language"),
+                "preferred_tts": profile.get("preferred_tts"),
+                "trained_ready": profile.get("trained_ready", False),
+            })
+        return json_ok(data=data)
+    except Exception as e:
+        logger.exception('list_voices exception:')
+        return json_error(str(e))
+
+
 # ─── 路由注册 ──────────────────────────────────────────────────────────────
 
 def setup_routes(app):
+    # This is the project's public control surface. New platform adapters
+    # should ideally map into these routes instead of bypassing session logic.
     """注册所有路由到 aiohttp app"""
     # 这里就是项目当前所有对外业务入口的总表。
     # 快手适配时很可能会新增一层“平台 webhook -> 内部统一接口”的转换。
@@ -174,4 +206,5 @@ def setup_routes(app):
     app.router.add_post("/record", record)
     app.router.add_post("/interrupt_talk", interrupt_talk)
     app.router.add_post("/is_speaking", is_speaking)
+    app.router.add_get("/voices", list_voices)
     app.router.add_static('/', path='web')

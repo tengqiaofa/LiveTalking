@@ -12,10 +12,13 @@ from registry import register
 
 @register("tts", "edgetts")
 class EdgeTTS(BaseTTS):
+    # EdgeTTS is the lightest provider in this repo: cloud synthesis in, local
+    # decode/resample/chunking out through the shared BaseTTS pipeline.
     def txt_to_audio(self,msg:tuple[str, dict]):
         text,textevent = msg
+        tts_cfg, textevent, _ = self.resolve_tts_request(textevent)
         # EdgeTTS 里 REF_FILE 被当成 voice 名称使用。
-        voicename = textevent.get('tts', {}).get('ref_file',self.opt.REF_FILE) #self.opt.REF_FILE #"zh-CN-YunxiaNeural"
+        voicename = tts_cfg.get('ref_file', self.opt.REF_FILE)
         t = time.time()
         asyncio.new_event_loop().run_until_complete(self.__main(voicename,text))
         logger.info(f'-------edge tts time:{time.time()-t:.4f}s')
@@ -25,21 +28,13 @@ class EdgeTTS(BaseTTS):
         
         self.input_stream.seek(0)
         stream = self.__create_bytes_stream(self.input_stream)
-        streamlen = stream.shape[0]
-        idx=0
+        first_chunk = True
+        remainder = np.array([], dtype=np.float32)
         # 合成完的一整段音频再次切成 20ms 小块，统一喂给下游。
-        while streamlen >= self.chunk and self.state==State.RUNNING:
-            eventpoint={}
-            streamlen -= self.chunk
-            if idx==0:
-                eventpoint={'status':'start','text':text}
-            elif streamlen<self.chunk:
-                eventpoint={'status':'end','text':text}
-            eventpoint.update(**textevent) #eventpoint={'status':'end','text':text,'msgevent':textevent}
-            self.parent.put_audio_frame(stream[idx:idx+self.chunk],eventpoint)
-            idx += self.chunk
-        #if streamlen>0:  #skip last frame(not 20ms)
-        #    self.queue.put(stream[idx:])
+        first_chunk, remainder = self.push_audio_samples(
+            stream, textevent, text, first_chunk, remainder
+        )
+        self.finalize_audio_samples(remainder, textevent, text, first_chunk)
         self.input_stream.seek(0)
         self.input_stream.truncate() 
 
@@ -60,6 +55,8 @@ class EdgeTTS(BaseTTS):
         return stream
     
     async def __main(self,voicename: str, text: str):
+        # edge_tts returns compressed audio chunks asynchronously, which we
+        # collect into memory before converting them into 16kHz PCM chunks.
         try:
             communicate = edge_tts.Communicate(text, voicename)
 

@@ -42,6 +42,9 @@ function negotiate() {
         return response.json();
     }).then((answer) => {
         document.getElementById('sessionid').value = answer.sessionid
+        document.dispatchEvent(new CustomEvent('livetalking:session-ready', {
+            detail: { sessionid: answer.sessionid }
+        }));
         return pc.setRemoteDescription(answer);
     }).catch((e) => {
         alert(e);

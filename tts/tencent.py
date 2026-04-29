@@ -22,6 +22,8 @@ _ACTION = "TextToStreamAudio"
 # 这里除了音频处理，还包含签名生成逻辑。
 @register("tts", "tencent")
 class TencentTTS(BaseTTS):
+    # Tencent Cloud TTS adds a request-signing step before opening the streaming
+    # response, but downstream packetization matches the same local pattern.
     def __init__(self, opt, parent):
         super().__init__(opt,parent)
         self.appid = os.getenv("TENCENT_APPID")
@@ -34,6 +36,8 @@ class TencentTTS(BaseTTS):
         self.speed = 0
     
     def __gen_signature(self, params):
+        # Tencent's API expects a canonicalized parameter string signed with the
+        # account secret key before the request is accepted.
         sort_dict = sorted(params.keys())
         sign_str = "POST" + _HOST + _PATH + "?"
         for key in sort_dict:

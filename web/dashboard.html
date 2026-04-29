@@ -369,6 +369,13 @@
                         </ul>
                     </div>
                     <div class="card-body">
+                        <div class="mb-3">
+                            <label for="voice-select" class="form-label">选择音色</label>
+                            <select class="form-select" id="voice-select">
+                                <option value="">加载音色中...</option>
+                            </select>
+                            <div class="form-text" id="voice-help">训练音色会优先走 GPT-SoVITS，普通音色可继续走系统声线。</div>
+                        </div>
                         <div class="tab-content" id="interaction-tabs-content">
                             <!-- 对话模式 -->
                             <div class="tab-pane fade show active" id="chat" role="tabpanel" aria-labelledby="chat-tab">
@@ -471,6 +478,49 @@
                 messagesContainer.scrollTop(messagesContainer[0].scrollHeight);
             }
 
+            function getSelectedVoicePayload() {
+                const voiceId = $('#voice-select').val();
+                if (!voiceId) {
+                    return null;
+                }
+                return { voice_id: voiceId };
+            }
+
+            function loadVoiceProfiles() {
+                fetch('/voices?sessionid=' + encodeURIComponent(String(document.getElementById('sessionid').value)))
+                    .then(response => response.json())
+                    .then(result => {
+                        const select = $('#voice-select');
+                        select.empty();
+                        if (!result || result.code !== 0 || !Array.isArray(result.data) || result.data.length === 0) {
+                            select.append('<option value="">未获取到音色</option>');
+                            return;
+                        }
+
+                        result.data.forEach(profile => {
+                            const label = profile.trained_ready
+                                ? `${profile.display_name}??????`
+                                : `${profile.display_name}??????`;
+                            const option = $('<option></option>')
+                                .val(profile.id)
+                                .text(label)
+                                .attr('data-trained', profile.trained_ready ? '1' : '0')
+                                .attr('data-description', profile.description || '');
+                            select.append(option);
+                        });
+
+                        const trainedOption = result.data.find(item => item.trained_ready) || result.data[0];
+                        if (trainedOption) {
+                            select.val(trainedOption.id);
+                            $('#voice-help').text(trainedOption.description || '已选择音色。');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('加载音色列表失败:', error);
+                        $('#voice-select').html('<option value="">音色加载失败</option>');
+                    });
+            }
+
             // 开始/停止按钮
             $('#start').click(function() {
                 updateConnectionStatus('connecting');
@@ -561,12 +611,14 @@
                 
                 console.log('Sending echo message:', message);
                 
+                const ttsPayload = getSelectedVoicePayload();
                 fetch('/human', {
                     body: JSON.stringify({
                         text: message,
                         type: 'echo',
                         interrupt: true,
                         sessionid: String(document.getElementById('sessionid').value),
+                        tts: ttsPayload,
                     }),
                     headers: {
                         'Content-Type': 'application/json'
@@ -586,12 +638,14 @@
                 
                 console.log('Sending chat message:', message);
                 
+                const ttsPayload = getSelectedVoicePayload();
                 fetch('/human', {
                     body: JSON.stringify({
                         text: message,
                         type: 'chat',
                         interrupt: true,
                         sessionid: String(document.getElementById('sessionid').value),
+                        tts: ttsPayload,
                     }),
                     headers: {
                         'Content-Type': 'application/json'
@@ -711,6 +765,7 @@
                                 type: 'chat',
                                 interrupt: true,
                                 sessionid: String(document.getElementById('sessionid').value),
+                                tts: getSelectedVoicePayload(),
                             }),
                             headers: {
                                 'Content-Type': 'application/json'
@@ -723,6 +778,13 @@
                     }
                 }, 500); 
             }
+
+            $('#voice-select').on('change', function() {
+                const selected = $(this).find('option:selected');
+                $('#voice-help').text(selected.attr('data-description') || '已选择音色。');
+            });
+
+            loadVoiceProfiles();
 
             // WebRTC 相关功能
             if (typeof window.onWebRTCConnected === 'function') {

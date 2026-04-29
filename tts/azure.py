@@ -10,6 +10,8 @@ from registry import register
 # 文本提交后，SDK 会不断回调 `_on_synthesizing()`，每次给一小段 PCM。
 @register("tts", "azuretts")
 class AzureTTS(BaseTTS):
+    # AzureTTS receives audio incrementally through SDK callbacks, which makes
+    # it fit naturally into the same chunk-based avatar playback pipeline.
     CHUNK_SIZE = 640  # 16kHz, 20ms, 16-bit Mono PCM size
     def __init__(self, opt, parent):
         super().__init__(opt,parent)
@@ -49,6 +51,8 @@ class AzureTTS(BaseTTS):
 
     # === 回调 ===
     def _on_synthesizing(self, evt: speechsdk.SpeechSynthesisEventArgs):
+        # The callback may arrive many times for one sentence, so we buffer raw
+        # PCM until enough samples accumulate for one project-standard chunk.
         if evt.result.reason == speechsdk.ResultReason.SynthesizingAudioCompleted:
             logger.info("SynthesizingAudioCompleted")
         elif evt.result.reason == speechsdk.ResultReason.Canceled:

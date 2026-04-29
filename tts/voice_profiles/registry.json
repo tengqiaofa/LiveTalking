@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "default_voice_id": "female_default",
+  "profiles": [
+    {
+      "id": "female_default",
+      "display_name": "默认-中文-女",
+      "description": "默认中文女声音色，可直接用于朗读文本，也可继续迭代训练。",
+      "profile_dir": "./profiles/female_default",
+      "preferred_tts": "edgetts",
+      "tts": {
+        "language": "zh"
+      },
+      "tts_overrides": {
+        "edgetts": {
+          "ref_file": "zh-CN-XiaoxiaoNeural"
+        },
+        "azuretts": {
+          "ref_file": "zh-CN-XiaoxiaoMultilingualNeural"
+        },
+        "qwentts": {
+          "ref_file": "Cherry"
+        },
+        "gpt-sovits": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        },
+        "cosyvoice": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        },
+        "xtts": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "zh-cn"
+        },
+        "indextts2": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        }
+      },
+      "reference": {
+        "text_file": "./reference/ref.txt"
+      },
+      "training": {
+        "engine": "gpt-sovits",
+        "dataset_dir": "./dataset",
+        "workspace_dir": "./workspace",
+        "output_dir": "./training_output"
+      }
+    },
+    {
+      "id": "male_default",
+      "display_name": "默认-中文-男",
+      "description": "默认中文男声音色，可直接用于朗读文本，也可继续迭代训练。",
+      "profile_dir": "./profiles/male_default",
+      "preferred_tts": "edgetts",
+      "tts": {
+        "language": "zh"
+      },
+      "tts_overrides": {
+        "edgetts": {
+          "ref_file": "zh-CN-YunxiNeural"
+        },
+        "azuretts": {
+          "ref_file": "zh-CN-YunxiMultilingualNeural"
+        },
+        "qwentts": {
+          "ref_file": "Ethan"
+        },
+        "gpt-sovits": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        },
+        "cosyvoice": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        },
+        "xtts": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "zh-cn"
+        },
+        "indextts2": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt"
+        }
+      },
+      "reference": {
+        "text_file": "./reference/ref.txt"
+      },
+      "training": {
+        "engine": "gpt-sovits",
+        "dataset_dir": "./dataset",
+        "workspace_dir": "./workspace",
+        "output_dir": "./training_output"
+      }
+    },
+    {
+      "id": "female_en_default",
+      "display_name": "默认-英文-女",
+      "description": "默认英文女声音色，适合英文朗读和后续继续训练。",
+      "profile_dir": "./profiles/female_en_default",
+      "preferred_tts": "edgetts",
+      "tts": {
+        "language": "en"
+      },
+      "tts_overrides": {
+        "edgetts": {
+          "ref_file": "en-US-AriaNeural",
+          "language": "en"
+        },
+        "qwentts": {
+          "ref_file": "Chelsie",
+          "language": "en"
+        },
+        "gpt-sovits": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "en"
+        },
+        "indextts2": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "en"
+        }
+      },
+      "reference": {
+        "text_file": "./reference/ref.txt"
+      },
+      "training": {
+        "engine": "gpt-sovits",
+        "dataset_dir": "./dataset",
+        "workspace_dir": "./workspace",
+        "output_dir": "./training_output"
+      }
+    },
+    {
+      "id": "male_en_default",
+      "display_name": "默认-英文-男",
+      "description": "默认英文男声音色，适合英文朗读和后续继续训练。",
+      "profile_dir": "./profiles/male_en_default",
+      "preferred_tts": "edgetts",
+      "tts": {
+        "language": "en"
+      },
+      "tts_overrides": {
+        "edgetts": {
+          "ref_file": "en-US-GuyNeural",
+          "language": "en"
+        },
+        "qwentts": {
+          "ref_file": "Ethan",
+          "language": "en"
+        },
+        "gpt-sovits": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "en"
+        },
+        "indextts2": {
+          "ref_file": "./reference/ref.wav",
+          "ref_text_file": "./reference/ref.txt",
+          "language": "en"
+        }
+      },
+      "reference": {
+        "text_file": "./reference/ref.txt"
+      },
+      "training": {
+        "engine": "gpt-sovits",
+        "dataset_dir": "./dataset",
+        "workspace_dir": "./workspace",
+        "output_dir": "./training_output"
+      }
+    }
+  ]
+}

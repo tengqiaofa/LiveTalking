@@ -9,7 +9,10 @@ from .base_tts import BaseTTS, State
 from registry import register
 
 # IndexTTS2 通过 Gradio 接口工作，特点是会先把长文本拆句，再逐段生成音频。
+@register("tts", "indextts2")
 class IndexTTS2(BaseTTS):
+    # IndexTTS2 integrates through a Gradio API and is optimized for long text
+    # by segmenting it before generating each chunk of speech.
     def __init__(self, opt, parent):
         super().__init__(opt, parent)
         # IndexTTS2 配置参数
@@ -33,6 +36,10 @@ class IndexTTS2(BaseTTS):
     def txt_to_audio(self, msg):
         text, textevent = msg
         try:
+            tts_cfg, textevent, _ = self.resolve_tts_request(textevent)
+            ref_audio_path = tts_cfg.get('ref_file', self.ref_audio_path)
+            if not self.ensure_required_tts_fields(tts_cfg, textevent, text, "ref_file"):
+                return
             # 先进行文本分割
             segments = self.split_text(text)
             if not segments:
@@ -40,26 +47,30 @@ class IndexTTS2(BaseTTS):
                 return
             
             logger.info(f"IndexTTS2 文本分割为 {len(segments)} 个片段")
-            
+            first_chunk = True
+            remainder = np.array([], dtype=np.float32)
             # 循环生成每个片段的音频
             for i, segment_text in enumerate(segments):
-                if self.state != State.RUNNING:
+                if not self.is_request_active(textevent):
                     break
                     
                 logger.info(f"IndexTTS2 正在生成第 {i+1}/{len(segments)} 段音频...")
-                audio_file = self.indextts2_generate(segment_text)
+                audio_file = self.indextts2_generate(segment_text, ref_audio_path)
                 
                 if audio_file:
-                    # 为每个片段创建事件信息
-                    segment_msg = (segment_text, textevent)
-                    self.file_to_stream(audio_file, segment_msg, is_first=(i==0), is_last=(i==len(segments)-1))
+                    first_chunk, remainder = self.file_to_stream(
+                        audio_file, text, textevent, first_chunk, remainder
+                    )
                 else:
                     logger.error(f"IndexTTS2 第 {i+1} 段音频生成失败")
+            self.finalize_audio_samples(remainder, textevent, text, first_chunk)
                     
         except Exception as e:
             logger.exception(f"IndexTTS2 txt_to_audio 错误: {e}")
 
     def split_text(self, text):
+        # Long-form text is segmented first so the remote backend can stay
+        # stable and avoid oversized single-request generations.
         """使用 IndexTTS2 API 分割文本"""
         try:
             logger.info(f"IndexTTS2 开始分割文本，长度: {len(text)}")
@@ -93,7 +104,7 @@ class IndexTTS2(BaseTTS):
             logger.exception(f"IndexTTS2 文本分割失败: {e}")
             return [text]  # 如果分割失败，返回原文本
 
-    def indextts2_generate(self, text):
+    def indextts2_generate(self, text, ref_audio_path):
         """调用 IndexTTS2 Gradio API 生成语音"""
         start = time.perf_counter()
         
@@ -101,9 +112,9 @@ class IndexTTS2(BaseTTS):
             # 调用 gen_single API
             result = self.client.predict(
                 emo_control_method="Same as the voice reference",
-                prompt=self.handle_file(self.ref_audio_path),
+                prompt=self.handle_file(ref_audio_path),
                 text=text,
-                emo_ref_path=self.handle_file(self.ref_audio_path),
+                emo_ref_path=self.handle_file(ref_audio_path),
                 emo_weight=0.8,
                 vec1=0.5,
                 vec2=0,
@@ -142,10 +153,10 @@ class IndexTTS2(BaseTTS):
             logger.exception(f"IndexTTS2 API调用失败: {e}")
             return None
 
-    def file_to_stream(self, audio_file, msg, is_first=False, is_last=False):
+    def file_to_stream(self, audio_file, text, textevent, first_chunk, remainder):
+        # IndexTTS2 returns generated files, so this helper converts each file
+        # back into the same incremental stream abstraction used by other TTS backends.
         """将音频文件转换为音频流"""
-        text, textevent = msg
-        
         try:
             # 读取音频文件
             stream, sample_rate = sf.read(audio_file)
@@ -163,28 +174,9 @@ class IndexTTS2(BaseTTS):
             if sample_rate != self.sample_rate and stream.shape[0] > 0:
                 logger.info(f'IndexTTS2 重采样: {sample_rate}Hz -> {self.sample_rate}Hz')
                 stream = resampy.resample(x=stream, sr_orig=sample_rate, sr_new=self.sample_rate)
-            
-            # 分块发送音频流
-            streamlen = stream.shape[0]
-            idx = 0
-            first_chunk = True
-            
-            while streamlen >= self.chunk and self.state == State.RUNNING:
-                eventpoint = None
-                
-                # 只在第一个片段的第一个chunk发送start事件
-                if is_first and first_chunk:
-                    eventpoint = {'status': 'start', 'text': text, 'msgevent': textevent}
-                    first_chunk = False
-                
-                self.parent.put_audio_frame(stream[idx:idx + self.chunk], eventpoint)
-                idx += self.chunk
-                streamlen -= self.chunk
-            
-            # 只在最后一个片段发送end事件
-            if is_last:
-                eventpoint = {'status': 'end', 'text': text, 'msgevent': textevent}
-                self.parent.put_audio_frame(np.zeros(self.chunk, np.float32), eventpoint)
+            first_chunk, remainder = self.push_audio_samples(
+                stream, textevent, text, first_chunk, remainder
+            )
             
             # 清理临时文件
             try:
@@ -193,6 +185,7 @@ class IndexTTS2(BaseTTS):
                     logger.info(f"IndexTTS2 已删除临时文件: {audio_file}")
             except Exception as e:
                 logger.warning(f"IndexTTS2 删除临时文件失败: {e}")
-                
+            return first_chunk, remainder
         except Exception as e:
             logger.exception(f"IndexTTS2 音频流处理失败: {e}")
+        return first_chunk, remainder

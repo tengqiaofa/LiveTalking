@@ -3,6 +3,7 @@ import numpy as np
 import resampy
 import soundfile as sf
 import requests
+import threading
 from io import BytesIO
 from typing import Iterator
 
@@ -10,25 +11,64 @@ from utils.logger import logger
 from .base_tts import BaseTTS, State
 from registry import register
 
+_WEIGHTS_LOCK = threading.Lock()
+_ACTIVE_WEIGHTS = {
+    "gpt_model": None,
+    "sovits_model": None,
+}
+
 @register("tts", "gpt-sovits")
 class SovitsTTS(BaseTTS):
+    def _ensure_runtime_weights(self, tts_cfg: dict):
+        # The shared GPT-SoVITS API can serve multiple voice profiles, so we
+        # hot-swap it to the profile's latest trained weights before synthesis.
+        gpt_model = tts_cfg.get("trained_gpt_model")
+        sovits_model = tts_cfg.get("trained_sovits_model")
+        server_url = tts_cfg.get("tts_server", self.opt.TTS_SERVER)
+        if not gpt_model or not sovits_model:
+            return
+
+        with _WEIGHTS_LOCK:
+            if _ACTIVE_WEIGHTS["gpt_model"] != gpt_model:
+                res = requests.get(
+                    f"{server_url}/set_gpt_weights",
+                    params={"weights_path": gpt_model},
+                    timeout=120,
+                )
+                res.raise_for_status()
+                _ACTIVE_WEIGHTS["gpt_model"] = gpt_model
+            if _ACTIVE_WEIGHTS["sovits_model"] != sovits_model:
+                res = requests.get(
+                    f"{server_url}/set_sovits_weights",
+                    params={"weights_path": sovits_model},
+                    timeout=120,
+                )
+                res.raise_for_status()
+                _ACTIVE_WEIGHTS["sovits_model"] = sovits_model
+
     def txt_to_audio(self,msg:tuple[str, dict]): 
         text,textevent = msg
+        tts_cfg, textevent, _ = self.resolve_tts_request(textevent)
         # GPT-SoVITS 一般依赖参考音频 + 参考文本做语音克隆。
-        ref_file = textevent.get('tts', {}).get('ref_file',self.opt.REF_FILE)
-        ref_text = textevent.get('tts', {}).get('ref_text',self.opt.REF_TEXT)
+        ref_file = tts_cfg.get('ref_file', self.opt.REF_FILE)
+        ref_text = tts_cfg.get('ref_text', self.opt.REF_TEXT)
+        if not self.ensure_required_tts_fields(tts_cfg, textevent, text, "ref_file", "ref_text"):
+            return
+        self._ensure_runtime_weights(tts_cfg)
         self.stream_tts(
             self.gpt_sovits(
                 text=text,
                 reffile=ref_file,
                 reftext=ref_text,
-                language="zh", #en args.language,
-                server_url=self.opt.TTS_SERVER, #"http://127.0.0.1:5000", #args.server_url,
+                language=tts_cfg.get("language", "zh"),
+                server_url=tts_cfg.get("tts_server", self.opt.TTS_SERVER),
             ),
-            msg
+            (text, textevent)
         )
 
     def gpt_sovits(self, text, reffile, reftext,language, server_url) -> Iterator[bytes]:
+        # Request streaming audio so the first spoken chunk can reach the avatar
+        # pipeline without waiting for the full sentence to finish synthesizing.
         start = time.perf_counter()
         req={
             'text':text,
@@ -92,23 +132,18 @@ class SovitsTTS(BaseTTS):
     def stream_tts(self,audio_stream,msg:tuple[str, dict]):
         text,textevent = msg
         first = True
+        remainder = np.array([], dtype=np.float32)
         for chunk in audio_stream:
-            if chunk is not None and len(chunk)>0:          
+            if not self.is_request_active(textevent):
+                # Abort old speech immediately after flush_talk() changes the
+                # active generation for this TTS worker.
+                break
+            if chunk is not None and len(chunk)>0:
                 # 每个 chunk 都是一小段音频文件片段，需要先解码成波形。
                 byte_stream=BytesIO(chunk)
                 stream = self.__create_bytes_stream(byte_stream)
-                streamlen = stream.shape[0]
-                idx=0
-                while streamlen >= self.chunk:
-                    eventpoint={}
-                    if first:
-                        eventpoint={'status':'start','text':text}
-                        first = False
-                    eventpoint.update(**textevent) 
-                    self.parent.put_audio_frame(stream[idx:idx+self.chunk],eventpoint)
-                    streamlen -= self.chunk
-                    idx += self.chunk
+                first, remainder = self.push_audio_samples(
+                    stream, textevent, text, first, remainder
+                )
         # 最后补一个 end 事件，方便前端或业务层知道本句播报完成。
-        eventpoint={'status':'end','text':text}
-        eventpoint.update(**textevent) 
-        self.parent.put_audio_frame(np.zeros(self.chunk,np.float32),eventpoint)
+        self.finalize_audio_samples(remainder, textevent, text, first)

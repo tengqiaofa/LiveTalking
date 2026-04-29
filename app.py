@@ -80,6 +80,8 @@ def randN(N)->int:
     return random.randint(min, max - 1)
 
 def build_avatar_session(sessionid:str, params:dict)->BaseAvatar:
+    # Build a session-scoped opt so per-user overrides do not leak into
+    # the global default configuration shared by other sessions.
     # 每个用户/连接都需要一份独立的 opt 副本。
     # 否则像 sessionid、参考音色、动作编排这类“会话级配置”会互相污染。
     opt_this = copy.deepcopy(opt)
@@ -125,6 +127,11 @@ async def on_shutdown(app):
 
 def main():
     global rtc_manager, opt, model,load_avatar
+    # app.py is the assembly layer:
+    # 1) parse runtime config
+    # 2) load the selected avatar model and assets
+    # 3) register session / route / WebRTC managers
+    # 4) start the aiohttp server loop
     # 运行时解析命令行参数（来自 sys.argv）：
     # - 如果启动命令里传了参数（例如 --model musetalk），这里会读到传入值；
     # - 如果没传，则自动回退到 config.py 中定义的 default。
@@ -137,6 +144,7 @@ def main():
         'musetalk':   'avatars.musetalk_avatar',
         'wav2lip':    'avatars.wav2lip_avatar',
         'ultralight': 'avatars.ultralight_avatar',
+        'wav2lipls':  'avatars.wav2lipls_avatar',
     }
     import importlib
     avatar_mod = importlib.import_module(_avatar_modules[opt.model])
@@ -164,6 +172,17 @@ def main():
         model = load_model(opt)
         global_avatars[opt.avatar_id] = load_avatar(opt.avatar_id)
         warm_up(opt.batch_size,global_avatars[opt.avatar_id],160)
+    elif opt.model == 'wav2lipls':
+        # Wav2LipLS：按 README 支持 192/384 两套 checkpoint。
+        if opt.modelfile != '':
+            model = load_model("./models/" + opt.modelfile, opt.modelres)
+        else:
+            if opt.modelres == 384:
+                model = load_model("./models/checkpoint_step002130000.pth", opt.modelres)
+            else:
+                model = load_model("./models/checkpoint_step001430000.pth", opt.modelres)
+        global_avatars[opt.avatar_id] = load_avatar(opt.avatar_id)
+        warm_up(opt.batch_size, model, opt.modelres)
 
     # 把“如何创建会话”的工厂函数交给 SessionManager。
     # 以后即使不是 WebRTC 场景，只要要创建一个数字人会话，也能复用这条入口。
@@ -210,6 +229,9 @@ def main():
     logger.info('start http server; http://<serverip>:'+str(opt.listenport)+'/'+pagename)
     logger.info('如果使用webrtc，推荐访问webrtc集成前端: http://<serverip>:'+str(opt.listenport)+'/dashboard.html')
     def run_server(runner):
+        # Keep the network event loop isolated from model worker threads.
+        # This avoids mixing aiohttp lifecycle work with long-running
+        # inference and streaming loops.
         # 单独创建事件循环，避免和模型线程、推流线程混在一起。
         # 这是这个项目把“异步网络层”和“同步推理层”拼在一起的关键做法之一。
         loop = asyncio.new_event_loop()

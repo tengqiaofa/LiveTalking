@@ -27,6 +27,8 @@ DST_SR = 16000   # 项目标准采样率
 
 @register("tts", "qwentts")
 class QwenTTS(BaseTTS):
+    # QwenTTS keeps one long-lived WebSocket session open and commits text into
+    # that session repeatedly, which reduces connection setup overhead.
     """
     阿里云通义千问实时语音合成 (Qwen TTS Realtime)
     基于 DashScope Python SDK (dashscope >= 1.25.11)
@@ -124,10 +126,13 @@ class QwenTTS(BaseTTS):
     # ========================== 核心方法 ==========================
 
     def txt_to_audio(self, msg: tuple[str, dict]):
+        # Each synthesis request resets only per-utterance state, while the
+        # underlying provider session stays alive across multiple requests.
         text, textevent = msg
         t_start = time.perf_counter()
 
-        ref_file = textevent.get('tts', {}).get('ref_file',self.opt.REF_FILE)
+        tts_cfg, textevent, _ = self.resolve_tts_request(textevent)
+        ref_file = tts_cfg.get('ref_file', self.opt.REF_FILE)
 
         # 每合成一句新文本前，都把上一次的流式状态清干净。
         self._remainder = np.array([], dtype=np.float32)
@@ -165,60 +170,26 @@ class QwenTTS(BaseTTS):
 
     def _on_audio_data(self, pcm_data: bytes):
         """收到 PCM 24kHz 16bit mono 音频，一次性 resample 到 16kHz 后分块推送"""
-        if self.state != State.RUNNING:
+        if not self.is_request_active(self._current_textevent):
             self._remainder = np.array([], dtype=np.float32)
             return
 
         # DashScope 返回的是 PCM 24kHz，需要标准化成项目统一的 16kHz。
         samples_16k = np.frombuffer(pcm_data, dtype=np.int16).astype(np.float32) / 32768.0
-        #samples_16k = resampy.resample(x=samples_24k, sr_orig=SRC_SR, sr_new=DST_SR)
-
-        # 拼接上次剩余
-        if self._remainder.shape[0] > 0:
-            samples_16k = np.concatenate([self._remainder, samples_16k])
-
-        # 按项目统一节拍 20ms 一块往下游推。
-        idx = 0
-        total = samples_16k.shape[0]
-        while total - idx >= self.chunk and self.state == State.RUNNING:
-            frame = samples_16k[idx:idx + self.chunk]
-            eventpoint = {}
-            if self._first_chunk:
-                eventpoint = {'status': 'start', 'text': self._current_text}
-                self._first_chunk = False
-            eventpoint.update(**self._current_textevent)
-            self.parent.put_audio_frame(frame, eventpoint)
-            idx += self.chunk
-
-        # 不足一 chunk 的留到下次
-        self._remainder = samples_16k[idx:] if idx < total else np.array([], dtype=np.float32)
+        # 按项目统一节拍 20ms 一块往下游推，尾包留给下一次拼接。
+        self._first_chunk, self._remainder = self.push_audio_samples(
+            samples_16k, self._current_textevent, self._current_text, self._first_chunk, self._remainder
+        )
 
     def _flush_remainder(self):
         """合成完毕，推送剩余样本并发送 end 事件"""
-        if self.state != State.RUNNING:
+        if not self.is_request_active(self._current_textevent):
             self._remainder = np.array([], dtype=np.float32)
             return
-
-        # 推送剩余完整 chunk
-        if self._remainder.shape[0] >= self.chunk:
-            idx = 0
-            total = self._remainder.shape[0]
-            while total - idx >= self.chunk and self.state == State.RUNNING:
-                frame = self._remainder[idx:idx + self.chunk]
-                eventpoint = {}
-                if self._first_chunk:
-                    eventpoint = {'status': 'start', 'text': self._current_text}
-                    self._first_chunk = False
-                eventpoint.update(**self._current_textevent)
-                self.parent.put_audio_frame(frame, eventpoint)
-                idx += self.chunk
-
+        self._first_chunk = self.finalize_audio_samples(
+            self._remainder, self._current_textevent, self._current_text, self._first_chunk
+        )
         self._remainder = np.array([], dtype=np.float32)
-
-        # 发送 end 事件
-        eventpoint = {'status': 'end', 'text': self._current_text}
-        eventpoint.update(**self._current_textevent)
-        self.parent.put_audio_frame(np.zeros(self.chunk, np.float32), eventpoint)
 
     def stop_tts(self):
         self._tts_client.close()

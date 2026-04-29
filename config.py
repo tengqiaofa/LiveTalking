@@ -24,6 +24,8 @@ def str_or_int(value):
 def parse_args():
     """解析命令行参数"""
     parser = argparse.ArgumentParser(description="LiveTalking Digital Human Server")
+    # Centralize runtime defaults here so avatar, TTS, transport and training
+    # helpers all read from one source of truth.
 
     # ─── 时序/特征窗口参数 ───────────────────────────────────────────────
     # 这里不只是“音频提取参数”，而是整个实时链路的节拍参数：
@@ -51,7 +53,7 @@ def parse_args():
     # model 决定走哪套口型推理链路。
     # avatar_id 对应 data/avatars/ 下的一套素材目录。
     parser.add_argument('--model', type=str, default='wav2lip',
-                        help="avatar model: musetalk/wav2lip/ultralight")
+                        help="avatar model: musetalk/wav2lip/ultralight/wav2lipls")
     parser.add_argument('--avatar_id', type=str, default='wav2lip256_avatar1',
                         help="avatar id in data/avatars")
     parser.add_argument('--batch_size', type=int, default=16, help="infer batch")
@@ -74,7 +76,6 @@ def parse_args():
                         help="参考文件名或语音模型ID")
     parser.add_argument('--REF_TEXT', type=str, default=None)
     parser.add_argument('--TTS_SERVER', type=str, default='http://127.0.0.1:9880')
-
     # ─── 输出/传输参数 ─────────────────────────────────────────────────
     # transport 决定最后结果发往哪里：
     # - webrtc: 浏览器实时播放
@@ -90,6 +91,9 @@ def parse_args():
                         help="web listen port")
 
     opt = parser.parse_args()
+
+    # Parse custom video config once here so downstream avatar code can use a
+    # ready Python object instead of repeating file I/O and JSON parsing.
 
     # ─── 配置后处理 ────────────────────────────────────────────────────
     # 这里把 JSON 文件读成 Python 对象，方便后续 BaseAvatar 直接使用。

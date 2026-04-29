@@ -23,6 +23,30 @@
         margin-bottom: 8px;
     }
 
+    .field {
+        margin: 12px 0;
+    }
+
+    .field label {
+        display: block;
+        margin-bottom: 4px;
+        font-weight: 600;
+    }
+
+    .field select,
+    .field textarea {
+        width: 600px;
+        max-width: 100%;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    .hint {
+        margin-top: 4px;
+        color: #555;
+        font-size: 14px;
+    }
+
     #media {
         max-width: 1280px;
     }
@@ -41,10 +65,16 @@
 <!-- <button class="btn btn-primary" id="btn_download">Download Video</button> -->
 <input type="hidden" id="sessionid" value="0">
 <form class="form-inline" id="echo-form">
-    <div class="form-group">
-      <p>input text</p>
-
-      <textarea cols="2" rows="3" style="width:600px;height:50px;" class="form-control" id="message">test</textarea>
+    <div class="field">
+      <label for="voice-select">Select voice</label>
+      <select id="voice-select" class="form-control">
+        <option value="">Loading voices...</option>
+      </select>
+      <div class="hint" id="voice-help">Training voice list is loading.</div>
+    </div>
+    <div class="field">
+      <label for="message">Input text</label>
+      <textarea cols="2" rows="3" style="height:80px;" class="form-control" id="message">test</textarea>
     </div>
     <button type="submit" class="btn btn-default">Send</button>
   </form>
@@ -62,7 +92,84 @@
 </body>
 <script type="text/javascript" charset="utf-8">
 
+    function getCurrentSessionId() {
+      return String(document.getElementById('sessionid').value || '0');
+    }
+
+    function getVoiceDescription(voice) {
+      var parts = [];
+      if (voice.display_name) {
+        parts.push(voice.display_name);
+      }
+      if (voice.description) {
+        parts.push(voice.description);
+      }
+      return parts.join(' | ');
+    }
+
+    function updateVoiceHelp(voices, selectedId) {
+      var matched = null;
+      for (var i = 0; i < voices.length; i++) {
+        if (voices[i].id === selectedId) {
+          matched = voices[i];
+          break;
+        }
+      }
+      $('#voice-help').text(matched ? getVoiceDescription(matched) : 'No trained voice selected.');
+    }
+
+    async function loadVoices() {
+      try {
+        var response = await fetch('/voices?sessionid=' + encodeURIComponent(getCurrentSessionId()));
+        var payload = await response.json();
+        var voices = Array.isArray(payload.data)
+          ? payload.data
+          : (Array.isArray(payload.voices) ? payload.voices : []);
+        var trainedVoices = voices.filter(function(voice) {
+          return voice.trained_ready !== false;
+        });
+        var finalVoices = trainedVoices.length ? trainedVoices : voices;
+        var $select = $('#voice-select');
+        $select.empty();
+
+        if (!finalVoices.length) {
+          $select.append('<option value="">No voices available</option>');
+          $('#voice-help').text('No trained voices are available yet.');
+          return;
+        }
+
+        finalVoices.forEach(function(voice) {
+          var label = voice.display_name || voice.id;
+          if (voice.trained_ready) {
+            label += '（训练音色）';
+          }
+          $select.append(
+            $('<option></option>')
+              .attr('value', voice.id)
+              .text(label)
+          );
+        });
+
+        var defaultVoice = finalVoices.find(function(voice) {
+          return voice.trained_ready;
+        }) || finalVoices[0];
+        $select.val(defaultVoice.id);
+        updateVoiceHelp(finalVoices, defaultVoice.id);
+        $select.off('change.voicehelp').on('change.voicehelp', function() {
+          updateVoiceHelp(finalVoices, $(this).val());
+        });
+      } catch (error) {
+        console.error('Failed to load voices:', error);
+        $('#voice-select').html('<option value="">Failed to load voices</option>');
+        $('#voice-help').text('Voice list failed to load. Please refresh the page.');
+      }
+    }
+
 	$(document).ready(function() {
+      loadVoices();
+      document.addEventListener('livetalking:session-ready', function() {
+        loadVoices();
+      });
 	  // var host = window.location.hostname
 	  // var ws = new WebSocket("ws://"+host+":8000/humanecho");
 	  // //document.getElementsByTagName("video")[0].setAttribute("src", aa["video"]);
@@ -84,6 +191,7 @@
 	  $('#echo-form').on('submit', function(e) {
       e.preventDefault();
       var message = $('#message').val();
+      var voiceId = $('#voice-select').val();
       console.log('Sending: ' + message);
       console.log('sessionid: ',document.getElementById('sessionid').value);
       fetch('/human', {
@@ -92,6 +200,9 @@
                 type: 'echo',
                 interrupt: true,
                 sessionid: String(document.getElementById('sessionid').value),
+                tts: {
+                    voice_id: voiceId
+                }
             }),
             headers: {
                 'Content-Type': 'application/json'
