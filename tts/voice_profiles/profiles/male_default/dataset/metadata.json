@@ -1,0 +1,123 @@
+[
+  {
+    "clip_id": "clip_001",
+    "sentence": "沉默里的遇见",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_001.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_001.wav",
+    "duration_ms": 1435,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_002",
+    "sentence": "成物漫過青石白鹿石我總愛踩著鹿水去巷口的老懷樹下",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_002.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_002.wav",
+    "duration_ms": 5737,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_003",
+    "sentence": "等地與旅陽光",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_003.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_003.wav",
+    "duration_ms": 1341,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_004",
+    "sentence": "懷疏夜上的霧珠追著昨夜的月光",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_004.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_004.wav",
+    "duration_ms": 3294,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_005",
+    "sentence": "风一吹就滚落在手背上",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_005.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_005.wav",
+    "duration_ms": 2476,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_006",
+    "sentence": "凉得像谁没说出口的温柔",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_006.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_006.wav",
+    "duration_ms": 2505,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_007",
+    "sentence": "卖豆浆的阿婆推着木车从物里来",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_007.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_007.wav",
+    "duration_ms": 3247,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_008",
+    "sentence": "統領叮噹一聲",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_008.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_008.wav",
+    "duration_ms": 1444,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_009",
+    "sentence": "变状碎了满像的萌龙",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_009.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_009.wav",
+    "duration_ms": 2729,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_010",
+    "sentence": "车梯里的热气裹着黄豆香",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_010.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_010.wav",
+    "duration_ms": 2649,
+    "language": "zh"
+  },
+  {
+    "clip_id": "clip_011",
+    "sentence": "在微凉的空气里慢成一片暖云",
+    "gender": "male",
+    "age": "",
+    "source_file": "中文-男.m4a",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_011.wav",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_011.wav",
+    "duration_ms": 2975,
+    "language": "zh"
+  }
+]

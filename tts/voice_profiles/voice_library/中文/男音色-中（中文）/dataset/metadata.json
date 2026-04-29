@@ -1,0 +1,218 @@
+[
+  {
+    "clip_id": "clip_001",
+    "sentence": "有栖川宫第六代当主。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_0.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_001.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_001.wav"
+  },
+  {
+    "clip_id": "clip_002",
+    "sentence": "但其学生都十分尊敬他并怀念他上课时光。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_0.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_002.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_002.wav"
+  },
+  {
+    "clip_id": "clip_003",
+    "sentence": "普西尼亚克。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_003.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_003.wav"
+  },
+  {
+    "clip_id": "clip_004",
+    "sentence": "其后大厦改建为仓库及办公室。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_004.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_004.wav"
+  },
+  {
+    "clip_id": "clip_005",
+    "sentence": "阿根廷国家参议院是阿根廷国会的上议院。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_005.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_005.wav"
+  },
+  {
+    "clip_id": "clip_006",
+    "sentence": "过度换气综合症是晕眩症十分常见的诱因。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_006.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_006.wav"
+  },
+  {
+    "clip_id": "clip_007",
+    "sentence": "有关法案禁止国民参与英国国教以外的聚会。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_007.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_007.wav"
+  },
+  {
+    "clip_id": "clip_008",
+    "sentence": "斯渥克尔王朝的瑞典国王。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_10.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_008.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_008.wav"
+  },
+  {
+    "clip_id": "clip_009",
+    "sentence": "终于熬到十点",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_10.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_009.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_009.wav"
+  },
+  {
+    "clip_id": "clip_010",
+    "sentence": "越谷治未婚。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_010.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_010.wav"
+  },
+  {
+    "clip_id": "clip_011",
+    "sentence": "东德国家男子篮球队是东德的国家男子篮球队。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_12.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_011.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_011.wav"
+  },
+  {
+    "clip_id": "clip_012",
+    "sentence": "母汪氏。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_13.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_012.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_012.wav"
+  },
+  {
+    "clip_id": "clip_013",
+    "sentence": "此时不丹还是西藏的边陲。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_013.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_013.wav"
+  },
+  {
+    "clip_id": "clip_014",
+    "sentence": "在常州读小学。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_014.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_014.wav"
+  },
+  {
+    "clip_id": "clip_015",
+    "sentence": "亦于媒体的电视专题中获得当季连续剧第一位。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_015.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_015.wav"
+  },
+  {
+    "clip_id": "clip_016",
+    "sentence": "素攀地是某些泰国学者宣称曾经建立在其中部的古国。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_016.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_016.wav"
+  },
+  {
+    "clip_id": "clip_017",
+    "sentence": "卡累利阿苏维埃社会主义自治共和国国旗上的文字被更改。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_15.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_017.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_017.wav"
+  },
+  {
+    "clip_id": "clip_018",
+    "sentence": "请我去百元商店买",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_15.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_018.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_018.wav"
+  },
+  {
+    "clip_id": "clip_019",
+    "sentence": "清代康熙二十年也曾有过受损和修复纪录。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_019.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_019.wav"
+  },
+  {
+    "clip_id": "clip_020",
+    "sentence": "唐代朔方人。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_020.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_020.wav"
+  },
+  {
+    "clip_id": "clip_021",
+    "sentence": "干元初年复改置为深州。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_021.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_021.wav"
+  },
+  {
+    "clip_id": "clip_022",
+    "sentence": "这引致后来伊阿宋乘阿格号之历险。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_022.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_022.wav"
+  },
+  {
+    "clip_id": "clip_023",
+    "sentence": "帕妮丝被岛上的人们称作天使。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_023.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_023.wav"
+  },
+  {
+    "clip_id": "clip_024",
+    "sentence": "理论得到的答案必须符合实验测量的数据。",
+    "gender": "male",
+    "age": "fourties",
+    "source_file": "train_17.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\raw\\clip_024.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_default\\dataset\\wav32k\\clip_024.wav"
+  }
+]

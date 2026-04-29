@@ -1,0 +1,197 @@
+{
+  "version": 2,
+  "languages": [
+    {
+      "id": "zh",
+      "display_name": "中文",
+      "library_dir": "./中文",
+      "status": "active",
+      "voices": [
+        {
+          "profile_id": "female_default",
+          "display_name": "女音色-中（中文）",
+          "folder": "./中文/女音色-中（中文）",
+          "status": "trained",
+          "runtime_display_name": "默认-中文-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_default",
+          "display_name": "男音色-中（中文）",
+          "folder": "./中文/男音色-中（中文）",
+          "status": "trained",
+          "runtime_display_name": "默认-中文-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "display_name": "英文",
+      "library_dir": "./英文",
+      "status": "active",
+      "voices": [
+        {
+          "profile_id": "female_en_default",
+          "display_name": "女音色-英（英文）",
+          "folder": "./英文/女音色-英（英文）",
+          "status": "trained",
+          "runtime_display_name": "默认-英文-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_en_default",
+          "display_name": "男音色-英（英文）",
+          "folder": "./英文/男音色-英（英文）",
+          "status": "trained",
+          "runtime_display_name": "默认-英文-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "ja",
+      "display_name": "日语",
+      "library_dir": "./日语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_ja_default",
+          "display_name": "女音色-日（日语）",
+          "folder": "./日语/女音色-日（日语）",
+          "status": "planned",
+          "runtime_display_name": "默认-日语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_ja_default",
+          "display_name": "男音色-日（日语）",
+          "folder": "./日语/男音色-日（日语）",
+          "status": "planned",
+          "runtime_display_name": "默认-日语-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "display_name": "韩语",
+      "library_dir": "./韩语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_ko_default",
+          "display_name": "女音色-韩（韩语）",
+          "folder": "./韩语/女音色-韩（韩语）",
+          "status": "planned",
+          "runtime_display_name": "默认-韩语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_ko_default",
+          "display_name": "男音色-韩（韩语）",
+          "folder": "./韩语/男音色-韩（韩语）",
+          "status": "planned",
+          "runtime_display_name": "默认-韩语-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "display_name": "西班牙语",
+      "library_dir": "./西班牙语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_es_default",
+          "display_name": "女音色-西（西班牙语）",
+          "folder": "./西班牙语/女音色-西（西班牙语）",
+          "status": "planned",
+          "runtime_display_name": "默认-西班牙语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_es_default",
+          "display_name": "男音色-西（西班牙语）",
+          "folder": "./西班牙语/男音色-西（西班牙语）",
+          "status": "planned",
+          "runtime_display_name": "默认-西班牙语-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "display_name": "法语",
+      "library_dir": "./法语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_fr_default",
+          "display_name": "女音色-法（法语）",
+          "folder": "./法语/女音色-法（法语）",
+          "status": "planned",
+          "runtime_display_name": "默认-法语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_fr_default",
+          "display_name": "男音色-法（法语）",
+          "folder": "./法语/男音色-法（法语）",
+          "status": "planned",
+          "runtime_display_name": "默认-法语-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "display_name": "德语",
+      "library_dir": "./德语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_de_default",
+          "display_name": "女音色-德（德语）",
+          "folder": "./德语/女音色-德（德语）",
+          "status": "planned",
+          "runtime_display_name": "默认-德语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_de_default",
+          "display_name": "男音色-德（德语）",
+          "folder": "./德语/男音色-德（德语）",
+          "status": "planned",
+          "runtime_display_name": "默认-德语-男",
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "display_name": "阿拉伯语",
+      "library_dir": "./阿拉伯语",
+      "status": "planned",
+      "voices": [
+        {
+          "profile_id": "female_ar_default",
+          "display_name": "女音色-阿（阿拉伯语）",
+          "folder": "./阿拉伯语/女音色-阿（阿拉伯语）",
+          "status": "planned",
+          "runtime_display_name": "默认-阿拉伯语-女",
+          "gender": "female"
+        },
+        {
+          "profile_id": "male_ar_default",
+          "display_name": "男音色-阿（阿拉伯语）",
+          "folder": "./阿拉伯语/男音色-阿（阿拉伯语）",
+          "status": "planned",
+          "runtime_display_name": "默认-阿拉伯语-男",
+          "gender": "male"
+        }
+      ]
+    }
+  ]
+}

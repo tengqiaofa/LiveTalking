@@ -1,0 +1,326 @@
+[
+  {
+    "clip_id": "clip_001",
+    "sentence": "The barrel is greasy from the oil.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_0.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_001.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_001.wav"
+  },
+  {
+    "clip_id": "clip_002",
+    "sentence": "My paycheck isn't coming until next week.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_002.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_002.wav"
+  },
+  {
+    "clip_id": "clip_003",
+    "sentence": "The black shirted team are celebrating with one another",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_10.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_003.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_003.wav"
+  },
+  {
+    "clip_id": "clip_004",
+    "sentence": "Have you ever tried?",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_100.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_004.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_004.wav"
+  },
+  {
+    "clip_id": "clip_005",
+    "sentence": "Play an ep from Preap Sovath.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_101.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_005.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_005.wav"
+  },
+  {
+    "clip_id": "clip_006",
+    "sentence": "I need to know what theatre is playing A Happy Coersion",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_101.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_006.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_006.wav"
+  },
+  {
+    "clip_id": "clip_007",
+    "sentence": "Hockey player in white and a hockey player in red fighting over the puck",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_102.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_007.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_007.wav"
+  },
+  {
+    "clip_id": "clip_008",
+    "sentence": "We've certainly been in some sweet jams.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_102.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_008.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_008.wav"
+  },
+  {
+    "clip_id": "clip_009",
+    "sentence": "Officials of the government toasted the fiscal sovereignty last night.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_102.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_009.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_009.wav"
+  },
+  {
+    "clip_id": "clip_010",
+    "sentence": "A man dressed in full Santa attire with beard and glasses",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_102.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_010.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_010.wav"
+  },
+  {
+    "clip_id": "clip_011",
+    "sentence": "What am I going to say to Elvis?",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_102.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_011.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_011.wav"
+  },
+  {
+    "clip_id": "clip_012",
+    "sentence": "Two couples are about to get married",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_103.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_012.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_012.wav"
+  },
+  {
+    "clip_id": "clip_013",
+    "sentence": "Later on, it turned out that the walls were not impenetrable.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_103.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_013.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_013.wav"
+  },
+  {
+    "clip_id": "clip_014",
+    "sentence": "What's the matter with everybody?",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_103.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_014.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_014.wav"
+  },
+  {
+    "clip_id": "clip_015",
+    "sentence": "My Wacom tablet has a dodgy wire.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_103.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_015.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_015.wav"
+  },
+  {
+    "clip_id": "clip_016",
+    "sentence": "A row of tables and a bench outside of a restaurant",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_103.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_016.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_016.wav"
+  },
+  {
+    "clip_id": "clip_017",
+    "sentence": "That's what I'm afraid of.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_104.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_017.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_017.wav"
+  },
+  {
+    "clip_id": "clip_018",
+    "sentence": "Always be constructive when you criticize others.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_104.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_018.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_018.wav"
+  },
+  {
+    "clip_id": "clip_019",
+    "sentence": "I think there's a hole on your knapsack.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_104.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_019.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_019.wav"
+  },
+  {
+    "clip_id": "clip_020",
+    "sentence": "A woman in a blue apron is holding a container of ice cream",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_105.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_020.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_020.wav"
+  },
+  {
+    "clip_id": "clip_021",
+    "sentence": "Rival female basketball teams are playing a game in front of an audience at an indoor arena",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_105.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_021.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_021.wav"
+  },
+  {
+    "clip_id": "clip_022",
+    "sentence": "No-one knows what's behind this gate.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_105.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_022.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_022.wav"
+  },
+  {
+    "clip_id": "clip_023",
+    "sentence": "A man's house is his castle",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_105.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_023.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_023.wav"
+  },
+  {
+    "clip_id": "clip_024",
+    "sentence": "Two men in white lab coats look at a computer screen",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_106.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_024.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_024.wav"
+  },
+  {
+    "clip_id": "clip_025",
+    "sentence": "Dog leaps from water while woman kneels on the dock playing with him",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_107.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_025.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_025.wav"
+  },
+  {
+    "clip_id": "clip_026",
+    "sentence": "Pigs are cute and intelligent animals.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_107.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_026.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_026.wav"
+  },
+  {
+    "clip_id": "clip_027",
+    "sentence": "That rollercoaster was insane!",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_107.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_027.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_027.wav"
+  },
+  {
+    "clip_id": "clip_028",
+    "sentence": "Street scene featuring parked cars and a small grocery store",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_107.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_028.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_028.wav"
+  },
+  {
+    "clip_id": "clip_029",
+    "sentence": "Add the album Rock Solid to my playlist",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_108.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_029.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_029.wav"
+  },
+  {
+    "clip_id": "clip_030",
+    "sentence": "There ain't any more.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_108.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_030.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_030.wav"
+  },
+  {
+    "clip_id": "clip_031",
+    "sentence": "A boy in a red helmet hits a ball with a bat",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_108.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_031.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_031.wav"
+  },
+  {
+    "clip_id": "clip_032",
+    "sentence": "A woman lays in bed with her cat as she pets her",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_109.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_032.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_032.wav"
+  },
+  {
+    "clip_id": "clip_033",
+    "sentence": "A biker is fixing his tire on a sunny day",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_109.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_033.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_033.wav"
+  },
+  {
+    "clip_id": "clip_034",
+    "sentence": "The slang word for raw whiskey is booze.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_034.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_034.wav"
+  },
+  {
+    "clip_id": "clip_035",
+    "sentence": "It's gonna put our city on the map.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_110.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_035.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_035.wav"
+  },
+  {
+    "clip_id": "clip_036",
+    "sentence": "You can't get her on the phone.",
+    "gender": "male",
+    "age": "twenties",
+    "source_file": "train_112.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\raw\\clip_036.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\male_en_default\\dataset\\wav32k\\clip_036.wav"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "profile_id": "female_fr_default",
+  "runtime_display_name": "默认-法语-女",
+  "language": {
+    "code": "fr",
+    "name": "法语",
+    "tts_language": "fr"
+  },
+  "gender": "female",
+  "status": "planned",
+  "training_engine": "gpt-sovits",
+  "recommended_reference_files": [
+    "reference/ref.wav",
+    "reference/ref.txt"
+  ],
+  "recommended_inference_files": [
+    "reference/inference_ref.wav",
+    "reference/inference_ref.txt"
+  ]
+}

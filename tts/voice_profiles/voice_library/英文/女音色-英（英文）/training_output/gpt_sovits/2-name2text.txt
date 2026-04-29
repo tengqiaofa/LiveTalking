@@ -1,0 +1,24 @@
+clip_001.wav	S AH1 M HH AW2 , DH AH0 P ER1 P AH0 L K AH1 L ER0 F EY1 D AH0 D T UW1 G R EY1 .	None	Somehow, the purple colour faded to gray.
+clip_002.wav	W AH1 T SH AE1 L W IY1 D UW1 ?	None	What shall we do?
+clip_003.wav	S T AE1 N D IH0 NG AH0 L OW1 N IH0 N DH AH0 HH AO1 L W EY2 , SH IY1 R IH0 G R EH1 T IH0 D N AA1 T R EY1 Z IH0 NG HH ER1 HH AE1 N D B IH0 F AO1 R S P IY1 K IH0 NG IH0 N K L AE1 S .	None	Standing alone in the hallway, she regretted not raising her hand before speaking in class.
+clip_004.wav	P EY1 AH0 N D S P R EY1 , S T EY1 AH0 N D P R EY1 , P L EY1 AH0 N D S W EY1 , W AH1 T D IH1 D Y UW1 S EY1 ?	None	Pay and spray, stay and pray, play and sway, what did you say?
+clip_005.wav	W IY1 V B IH1 N AE1 S K T T UW1 S IY1 S AH0 N D D IH0 S IH1 S T , S OW1 L EH1 T AH1 S D UW1 N IY1 DH ER0 AH1 V DH OW1 Z TH IH1 NG Z .	None	We've been asked to cease and desist, so let us do neither of those things.
+clip_006.wav	IH0 N M AY1 AH0 P IH1 N Y AH0 N , Y UW1 W EH1 N T T UW1 F AA1 R W IH1 DH Y AO1 R S AE1 T AY2 ER0 P OW1 AH0 M .	None	In my opinion, you went too far with your satire poem.
+clip_007.wav	DH AH0 R AY1 N F AO2 R AH0 S T S AA1 R D IH0 P L IY1 T IH0 D , W IY1 T ER1 N D DH AH0 P L AE1 N AH0 T IH1 N T UW0 AH0 W EY1 S T G R AW1 N D .	None	The rainforests are depleted, we turned the planet into a waste ground.
+clip_008.wav	M EY1 AY1 K AH1 M IH0 N ?	None	May I come in?
+clip_009.wav	W AH1 T W IH1 L Y UW1 HH AE1 V T UW1 D R IH1 NG K ?	None	What will you have to drink?
+clip_010.wav	OW1 , T UW1 B IY1 SH UH1 R !	None	Oh, to be sure!
+clip_011.wav	D AH1 Z DH IH1 S M IY1 N HH IY1 W IH1 L G OW1 T UW1 JH EY1 L ?	None	Does this mean he will go to jail?
+clip_012.wav	W AH1 T EH1 L S K UH1 D IH1 T B IY1 ?	None	What else could it be?
+clip_013.wav	HH IY1 D IH1 D AH0 N T F IY1 L S OW1 HH AH1 NG G R IY0 DH OW1 , N AA1 T S IH1 N S HH IY1 HH AE1 D HH ER1 D DH AH0 D R AO1 N AW1 T S K R EY1 P IH0 NG N OY1 Z F R AH1 M AH0 P S T EH1 R Z .	None	He didn't feel so hungry though, not since he had heard the drawn-out scraping noise from upstairs.
+clip_014.wav	HH AE1 V Y UW1 P R IY0 P EH1 R D F AO1 R T AH0 M AA1 R OW2 Z JH IY0 AA1 G R AH0 F IY0 K W IH1 Z ?	None	Have you prepared for tomorrow's Geography quiz?
+clip_015.wav	IH2 N L AY1 N S K EY1 T S AA1 R L AY1 K AY1 S S K EY1 T S , B AH1 T W IH1 DH W IY1 L Z IH2 N S T EH1 D AH1 V B L EY1 D Z .	None	Inline skates are like ice skates, but with wheels instead of blades.
+clip_016.wav	W UH1 D Y UW1 B IH0 L IY1 V HH IY1 AE1 K CH UW2 AH0 L IY0 AE1 S K T M IY1 AW1 T ?	None	Would you believe he actually asked me out?
+clip_017.wav	OW2 K EY1 , AY1 W IH1 L N AA1 T B IY1 K AH0 N S ER1 N D .	None	Okay, I will not be concerned.
+clip_018.wav	N AH0 S EH1 S AH0 T IY0 IH1 Z AH0 HH AA1 R D N ER1 S , B AH1 T SH IY1 R EY1 Z AH0 Z S T R AO1 NG CH IH1 L D R AH0 N .	None	Necessity is a hard nurse, but she raises strong children.
+clip_019.wav	Y UW1 G OW1 IH0 NG D AW1 N DH AH0 P AH1 B T AH0 N AY1 T , L AH1 V ?	None	You going down the pub tonight, love?
+clip_020.wav	L IH1 S AH0 N AH0 N D L IH1 S AH0 N T UW1 M IY1 V EH1 R IY0 K L OW1 S L IY0 , W IY1 K AO1 L DH EH1 M L IH1 F T S , N AA1 T EH1 L AH0 V EY2 T ER0 Z .	None	Listen and listen to me very closely, we call them lifts, not elevators.
+clip_021.wav	AY1 AH2 N D ER0 S T AE1 N D , HH IY1 S EH1 D .	None	I understand, he said.
+clip_022.wav	CH IH1 R Z M EY1 T , HH IY1 S EH1 D T UW1 DH AH0 D R AY1 V ER0 AE1 Z HH IY1 L EH1 F T DH AH0 T AE1 K S IY0 .	None	Cheers mate, he said to the driver as he left the taxi.
+clip_023.wav	IH1 Z DH EH1 R R IH1 L IY0 N OW1 S AO1 R T AH1 V M AE1 N D AH0 T AO2 R IY0 AE1 K S EH2 S K AH0 N T R OW1 L ?	None	Is there really no sort of mandatory access control?
+clip_024.wav	HH OW1 L IY0 M OW1 L IY0 , Y UW1 W ER1 F AE1 S T AA1 N DH AH0 Z IH1 P L AY1 N !	None	Holy moly, you were fast on the zip line!

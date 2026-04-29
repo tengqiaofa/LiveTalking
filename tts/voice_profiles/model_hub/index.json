@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "engines": [
+    {
+      "id": "gpt_sovits",
+      "display_name": "GPT-SoVITS",
+      "base_models_dir": "./gpt_sovits/base_models",
+      "language_packs_dir": "./gpt_sovits/language_packs",
+      "finetuned_exports_dir": "./gpt_sovits/finetuned_exports"
+    },
+    {
+      "id": "cosyvoice",
+      "display_name": "CosyVoice",
+      "base_models_dir": "./cosyvoice/base_models",
+      "language_packs_dir": "./cosyvoice/language_packs",
+      "finetuned_exports_dir": "./cosyvoice/finetuned_exports"
+    },
+    {
+      "id": "xtts",
+      "display_name": "XTTS",
+      "base_models_dir": "./xtts/base_models",
+      "language_packs_dir": "./xtts/language_packs",
+      "finetuned_exports_dir": "./xtts/finetuned_exports"
+    },
+    {
+      "id": "indextts2",
+      "display_name": "IndexTTS2",
+      "base_models_dir": "./indextts2/base_models",
+      "language_packs_dir": "./indextts2/language_packs",
+      "finetuned_exports_dir": "./indextts2/finetuned_exports"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "profile_id": "male_ko_default",
+  "display_name": "男音色-韩（韩语）",
+  "runtime_display_name": "默认-韩语-男",
+  "language": {
+    "code": "ko",
+    "name": "韩语"
+  },
+  "gender": "male",
+  "status": "planned",
+  "training_engine": "gpt-sovits",
+  "reference": {
+    "wav": ".\\reference\\ref.wav",
+    "text": ".\\reference\\ref.txt"
+  },
+  "dataset": {
+    "metadata_csv": ".\\dataset\\metadata.csv",
+    "metadata_json": ".\\dataset\\metadata.json"
+  },
+  "training_output": {
+    "root": ".\\training_output\\gpt_sovits",
+    "note": "权重以实际目录中的模型文件为准"
+  },
+  "source_profile_dir": ".\\profiles\\male_ko_default",
+  "published_at": ""
+}

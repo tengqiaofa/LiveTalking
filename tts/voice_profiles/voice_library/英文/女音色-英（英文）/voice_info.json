@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "metadata_csv": ".\\dataset\\metadata.csv",
+    "metadata_json": ".\\dataset\\metadata.json"
+  },
+  "gender": "female",
+  "reference": {
+    "wav": ".\\reference\\ref.wav",
+    "text": ".\\reference\\ref.txt"
+  },
+  "display_name": "女音色-英（英文）",
+  "training_output": {
+    "root": ".\\training_output\\gpt_sovits",
+    "note": "权重以实际目录中的模型文件为准"
+  },
+  "source_profile_dir": ".\\profiles\\female_en_default",
+  "published_at": "2026-04-28 10:44:11",
+  "profile_id": "female_en_default",
+  "language": {
+    "code": "en",
+    "name": "英文"
+  },
+  "status": "trained",
+  "training_engine": "gpt-sovits",
+  "runtime_display_name": "默认-英文-女"
+}

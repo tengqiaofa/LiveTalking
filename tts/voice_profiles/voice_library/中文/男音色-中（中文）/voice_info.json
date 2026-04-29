@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "metadata_csv": ".\\dataset\\metadata.csv",
+    "metadata_json": ".\\dataset\\metadata.json"
+  },
+  "gender": "male",
+  "reference": {
+    "wav": ".\\reference\\ref.wav",
+    "text": ".\\reference\\ref.txt"
+  },
+  "display_name": "男音色-中（中文）",
+  "training_output": {
+    "root": ".\\training_output\\gpt_sovits",
+    "note": "权重以实际目录中的模型文件为准"
+  },
+  "source_profile_dir": ".\\profiles\\male_default",
+  "published_at": "2026-04-28 14:12:11",
+  "profile_id": "male_default",
+  "language": {
+    "code": "zh",
+    "name": "中文"
+  },
+  "status": "trained",
+  "training_engine": "gpt-sovits",
+  "runtime_display_name": "默认-中文-男"
+}

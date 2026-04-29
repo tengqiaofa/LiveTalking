@@ -1,0 +1,24 @@
+clip_001.wav	s e4 s a4 l i4 .	[2, 2, 2, 1]	色萨利.
+clip_002.wav	q van2 zh ou1 sh ir4 r en2 m in2 d ai4 b iao3 d a4 h ui4 sh ir4 q van2 zh ou1 sh ir4 d e5 z ui4 g ao1 q van2 l i4 j i1 g uan1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	泉州市人民代表大会是泉州市的最高权力机关.
+clip_003.wav	b a1 l a1 j v4 k e4 r en2 k ou3 b ian4 h ua4 t u2 sh ir4	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	巴拉聚克人口变化图示
+clip_004.wav	l u3 w a3 AA ang2 d i4 q v1 sh eng4 l uo4 l ang3 .	[2, 2, 2, 2, 2, 2, 2, 2, 1]	鲁瓦昂地区圣洛朗.
+clip_005.wav	z uo4 z i04 j i3 g ai1 z uo4 d e5 sh ir4	[2, 2, 2, 2, 2, 2, 2]	作自己该做的事
+clip_006.wav	t an2 l un2 d ui4 j vn1 sh ir4 sh en4 y ou3 y En2 j iu1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	谭纶对军事甚有研究.
+clip_007.wav	j in2 g uan3 l ing4 w ai4 y i2 g e5 ch eng2 g ong1 d e5 y van2 y in1 sh ir4 d ui4 d ong1 d e2 n ian2 q ing1 r en2 d e5 x i4 t ong3 p ei2 y ang3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	尽管另外一个成功的原因是对东德年轻人的系统培养.
+clip_008.wav	m a3 l ai2 x i1 y a4 h ua2 r en2 ch eng1 g uo2 h ua1 w ei2 d a4 h ong2 h ua1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	马来西亚华人称国花为大红花.
+clip_009.wav	t ong2 m ing2 p ing2 j v4 d ian4 sh ir4 j v4	[2, 2, 2, 2, 2, 2, 2]	同名评剧电视剧
+clip_010.wav	g ong1 r en2 g e2 m ing4 d ang3 sh ir4 b i4 l u3 d e5 y i2 g e5 t uo1 l uo4 c i02 j i1 zh u3 y i4 zh eng4 d ang3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	工人革命党是秘鲁的一个托洛茨基主义政党.
+clip_011.wav	w ang2 x i2 r en2 .	[2, 2, 2, 1]	王袭人.
+clip_012.wav	h u2 r ui4 q van2 zh ong1 h ua2 r en2 m in2 g ong4 h e2 g uo2 zh eng4 q van4 y E4 d e5 z ao3 q i1 k ai1 t uo4 zh e3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	胡瑞荃中华人民共和国证券业的早期开拓者.
+clip_013.wav	AA ao4 k e4 l an2 d a4 x ve2 sh ir4 w ei4 y v2 m ei3 g uo2 m i4 x ie1 g en1 zh ou1 AA ao4 k e4 l an2 x ian4 AA ao4 b en3 sh an1 h e2 l uo2 q ie4 s i01 t e4 sh an1 d e5 y i4 s uo3 g ong1 l i4 y En2 j iu1 x ing2 d a4 x ve2 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	奥克兰大学是位于美国密歇根州奥克兰县奥本山和罗切斯特山的一所公立研究型大学.
+clip_014.wav	w ei4 y v2 g ang3 d ing1 l i3 d a2 l u3 d an4 t e4 y v2 m u3 q in5 y i3 f an4 m ai4 c un1 l uo4 t e4 ch an3 zh ir1 h ua1 f eng1 y ao4 w ei2 sh eng1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	位于港町里达鲁旦特与母亲以贩卖村落特产之花封药为生.
+clip_015.wav	x ian4 z ai4 d ian3 c ang2 y v2 r ir4 b en3 sh ui3 h u4 sh ir4 d e5 zh ang1 k ao2 g uan3 d e2 ch uan1 b o2 w u4 g uan3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	现在典藏于日本水户市的彰考馆德川博物馆.
+clip_016.wav	n a2 q i3 y i4 x ie1 j iu4 y i1 k ai1 sh ir3 f eng2 b u3	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	拿起一些旧衣开始缝补
+clip_017.wav	d an4 g eng1 x in1 d e5 m o2 x ing2 y i3 d ian4 r ong2 sh ir4 ch u4 m o1 p ing2 w ei2 t e4 s e4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	但更新的模型以电容式触摸屏为特色.
+clip_018.wav	z ai4 zh e4 l i3 z i04 y ou2 d ian4 z i03 d e5 sh u4 l iang4 z u2 y i3 y ing2 x iang3 d ian4 b o1 d e5 ch uan2 b o1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	在这里自由电子的数量足以影响电波的传播.
+clip_019.wav	AA ai1 b ei4 EE er3 q iao2 r en2 k ou3 b ian4 h ua4 t u2 sh ir4	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	埃贝尔桥人口变化图示
+clip_020.wav	d ao4 l e5 EE er4 sh ir2 s ui4 sh ir2 b ian4 l i2 k ai1 sh an1 zh ong1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	到了二十岁时便离开山中.
+clip_021.wav	g ai1 p in2 d ao4 z ai4 w u1 k e4 l an2 j i2 m o2 EE er3 d uo1 w a3 b ei4 j in4 zh ir3 sh ou1 k an4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	该频道在乌克兰及摩尔多瓦被禁止收看.
+clip_022.wav	k an4 t ai2 y i4 sh ir4 d ian4 sh ir4 l u4 y ing3 sh ir4 j i2 q iu2 s ai4 p ing2 sh u4 sh ir4 d e5 s uo3 z ai4 d i5 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	看台亦是电视录影室及球赛评述室的所在地.
+clip_023.wav	p i2 f u1 y i4 y in1 b u2 zh eng4 ch ang2 d e5 j iao3 zh ir4 EE er2 q ve1 f a2 f ang2 sh ui3 g ong1 n eng2 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	皮肤亦因不正常的角质而缺乏防水功能.
+clip_024.wav	y ou2 r ir4 b en3 zh en1 zh u1 j ia1 g ong1 j ie4 y van2 l ao3 t eng2 t ang2 AA an1 j ia1 ch uang4 b an4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	由日本珍珠加工界元老藤堂安家创办.

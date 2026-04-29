@@ -1,0 +1,36 @@
+clip_001.wav	DH AH0 B AE1 R AH0 L IH1 Z G R IY1 S IY0 F R AH1 M DH AH0 OY1 L .	None	The barrel is greasy from the oil.
+clip_002.wav	M AY1 P EY1 CH EH2 K IH1 Z AH0 N T K AH1 M IH0 NG AH0 N T IH1 L N EH1 K S T W IY1 K .	None	My paycheck isn't coming until next week.
+clip_003.wav	DH AH0 B L AE1 K SH ER1 T IH0 D T IY1 M AA1 R S EH1 L AH0 B R EY2 T IH0 NG W IH1 DH W AH1 N AH0 N AH1 DH ER0	None	The black shirted team are celebrating with one another
+clip_004.wav	HH AE1 V Y UW1 EH1 V ER0 T R AY1 D ?	None	Have you ever tried?
+clip_005.wav	P L EY1 AE1 N IY1 P IY1 F R AH1 M P R IY1 EY2 P IY1 S OW1 V AE1 TH .	None	Play an ep from Preap Sovath.
+clip_006.wav	AY1 N IY1 D T UW1 N OW1 W AH1 T TH IY1 AH0 T ER0 IH1 Z P L EY1 IH0 NG EY1 HH AE1 P IY0 K OW1 ER1 ZH AH0 N	None	I need to know what theatre is playing A Happy Coersion
+clip_007.wav	HH AA1 K IY0 P L EY1 ER0 IH0 N W AY1 T AH0 N D AH0 HH AA1 K IY0 P L EY1 ER0 IH0 N R EH1 D F AY1 T IH0 NG OW1 V ER0 DH AH0 P AH1 K	None	Hockey player in white and a hockey player in red fighting over the puck
+clip_008.wav	W IY1 V S ER1 T AH0 N L IY0 B IH1 N IH0 N S AH1 M S W IY1 T JH AE1 M Z .	None	We've certainly been in some sweet jams.
+clip_009.wav	AH0 F IH1 SH AH0 L Z AH1 V DH AH0 G AH1 V ER0 N M AH0 N T T OW1 S T IH0 D DH AH0 F IH1 S K AH0 L S AA1 V R AH0 N T IY0 L AE1 S T N AY1 T .	None	Officials of the government toasted the fiscal sovereignty last night.
+clip_010.wav	EY1 M AE1 N D R EH1 S T IH0 N F UH1 L S AE1 N T AH0 AH0 T AY1 ER0 W IH1 DH B IH1 R D AH0 N D G L AE1 S AH0 Z	None	A man dressed in full Santa attire with beard and glasses
+clip_011.wav	W AH1 T AE1 M AY1 G OW1 IH0 NG T UW1 S EY1 T UW1 EH1 L V IH0 S ?	None	What am I going to say to Elvis?
+clip_012.wav	T UW1 K AH1 P AH0 L Z AA1 R AH0 B AW1 T T UW1 G EH1 T M EH1 R IY0 D	None	Two couples are about to get married
+clip_013.wav	L EY1 T ER0 AA1 N , IH1 T T ER1 N D AW1 T DH AE1 T DH AH0 W AO1 L Z W ER1 N AA1 T IH2 M P EH1 N AH0 T R AH0 B AH0 L .	None	Later on, it turned out that the walls were not impenetrable.
+clip_014.wav	W AH1 T S DH AH0 M AE1 T ER0 W IH1 DH EH1 V R IY0 B AA2 D IY0 ?	None	What's the matter with everybody?
+clip_015.wav	M AY1 W AA1 K AA0 M T AE1 B L AH0 T HH AE1 Z AH0 D AA1 JH IY0 W AY1 ER0 .	None	My Wacom tablet has a dodgy wire.
+clip_016.wav	EY1 R OW1 AH1 V T EY1 B AH0 L Z AH0 N D AH0 B EH1 N CH AW1 T S AY1 D AH1 V AH0 R EH1 S T ER0 AA2 N T	None	A row of tables and a bench outside of a restaurant
+clip_017.wav	DH AE1 T S W AH1 T AY1 M AH0 F R EY1 D AH1 V .	None	That's what I'm afraid of.
+clip_018.wav	AO1 L W EY2 Z B IY1 K AH0 N S T R AH1 K T IH0 V W EH1 N Y UW1 K R IH1 T IH0 S AY2 Z AH1 DH ER0 Z .	None	Always be constructive when you criticize others.
+clip_019.wav	AY1 TH IH1 NG K DH EH1 R Z AH0 HH OW1 L AA1 N Y AO1 R N AE1 P S AE2 K .	None	I think there's a hole on your knapsack.
+clip_020.wav	EY1 W UH1 M AH0 N IH0 N AH0 B L UW1 EY1 P R AH0 N IH1 Z HH OW1 L D IH0 NG AH0 K AH0 N T EY1 N ER0 AH1 V AY1 S K R IY1 M	None	A woman in a blue apron is holding a container of ice cream
+clip_021.wav	R AY1 V AH0 L F IY1 M EY2 L B AE1 S K AH0 T B AO2 L T IY1 M Z AA1 R P L EY1 IH0 NG AH0 G EY1 M IH0 N F R AH1 N T AH1 V AE1 N AA1 D IY0 AH0 N S AE1 T AE1 N IH1 N D AO2 R ER0 IY1 N AH0	None	Rival female basketball teams are playing a game in front of an audience at an indoor arena
+clip_022.wav	N OW1 W AH0 N N OW1 Z W AH1 T S B IH0 HH AY1 N D DH IH1 S G EY1 T .	None	No-one knows what's behind this gate.
+clip_023.wav	EY1 M AE1 N Z HH AW1 S IH1 Z HH IH1 Z K AE1 S AH0 L	None	A man's house is his castle
+clip_024.wav	T UW1 M EH1 N IH0 N W AY1 T L AE1 B K OW1 T S L UH1 K AE1 T AH0 K AH0 M P Y UW1 T ER0 S K R IY1 N	None	Two men in white lab coats look at a computer screen
+clip_025.wav	D AO1 G L IY1 P S F R AH1 M W AO1 T ER0 W AY1 L W UH1 M AH0 N N IY1 L Z AA1 N DH AH0 D AA1 K P L EY1 IH0 NG W IH1 DH HH IH1 M	None	Dog leaps from water while woman kneels on the dock playing with him
+clip_026.wav	P IH1 G Z AA1 R K Y UW1 T AH0 N D IH2 N T EH1 L AH0 JH AH0 N T AE1 N AH0 M AH0 L Z .	None	Pigs are cute and intelligent animals.
+clip_027.wav	DH AE1 T R OW1 L ER0 K OW2 S T ER0 W AA1 Z IH2 N S EY1 N !	None	That rollercoaster was insane!
+clip_028.wav	S T R IY1 T S IY1 N F IY1 CH ER0 IH0 NG P AA1 R K T K AA1 R Z AH0 N D AH0 S M AO1 L G R OW1 S ER0 IY0 S T AO1 R	None	Street scene featuring parked cars and a small grocery store
+clip_029.wav	AE1 D DH AH0 AE1 L B AH0 M R AA1 K S AA1 L AH0 D T UW1 M AY1 P L EY1 L IH0 S T	None	Add the album Rock Solid to my playlist
+clip_030.wav	DH EH1 R EY1 N T EH1 N IY0 M AO1 R .	None	There ain't any more.
+clip_031.wav	EY1 B OY1 IH0 N AH0 R EH1 D HH EH1 L M AH0 T HH IH1 T S AH0 B AO1 L W IH1 DH AH0 B AE1 T	None	A boy in a red helmet hits a ball with a bat
+clip_032.wav	EY1 W UH1 M AH0 N L EY1 Z IH0 N B EH1 D W IH1 DH HH ER1 K AE1 T AE1 Z SH IY1 P EH1 T S HH ER1	None	A woman lays in bed with her cat as she pets her
+clip_033.wav	EY1 B AY1 K ER0 IH1 Z F IH1 K S IH0 NG HH IH1 Z T AY1 ER0 AA1 N AH0 S AH1 N IY0 D EY1	None	A biker is fixing his tire on a sunny day
+clip_034.wav	DH AH0 S L AE1 NG W ER1 D F AO1 R R AA1 W IH1 S K IY0 IH1 Z B UW1 Z .	None	The slang word for raw whiskey is booze.
+clip_035.wav	IH1 T S G AA1 N AH0 P UH1 T AW1 ER0 S IH1 T IY0 AA1 N DH AH0 M AE1 P .	None	It's gonna put our city on the map.
+clip_036.wav	Y UW1 K AE1 N T G EH1 T HH ER1 AA1 N DH AH0 F OW1 N .	None	You can't get her on the phone.

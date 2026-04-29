@@ -1,0 +1,24 @@
+clip_001.wav	y ou3 q i1 ch uan1 g ong1 d i4 l iu4 d ai4 d ang1 zh u3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	有栖川宫第六代当主.
+clip_002.wav	d an4 q i2 x ve2 sh eng5 d ou1 sh ir2 f en1 z un1 j ing4 t a1 b ing4 h uai2 n ian4 t a1 sh ang4 k e4 sh ir2 g uang1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	但其学生都十分尊敬他并怀念他上课时光.
+clip_003.wav	p u3 x i1 n i2 y a3 k e4 .	[2, 2, 2, 2, 2, 1]	普西尼亚克.
+clip_004.wav	q i2 h ou4 d a4 sh a4 g ai3 j ian4 w ei2 c ang1 k u4 j i2 b an4 g ong1 sh ir4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	其后大厦改建为仓库及办公室.
+clip_005.wav	AA a1 g en1 t ing2 g uo2 j ia1 c an1 y i4 y van4 sh ir4 AA a1 g en1 t ing2 g uo2 h ui4 d e5 sh ang4 y i4 y van4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	阿根廷国家参议院是阿根廷国会的上议院.
+clip_006.wav	g uo4 d u4 h uan4 q i4 z ong1 h e2 zh eng4 sh ir4 y vn1 x van4 zh eng4 sh ir2 f en1 ch ang2 j ian4 d e5 y ou4 y in1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	过度换气综合症是晕眩症十分常见的诱因.
+clip_007.wav	y ou3 g uan1 f a3 AA an4 j in4 zh ir3 g uo2 m in2 c an1 y v4 y ing1 g uo2 g uo2 j iao4 y i3 w ai4 d e5 j v4 h ui4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	有关法案禁止国民参与英国国教以外的聚会.
+clip_008.wav	s i01 w o4 k e4 EE er3 w ang2 ch ao2 d e5 r ui4 d ian3 g uo2 w ang2 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	斯渥克尔王朝的瑞典国王.
+clip_009.wav	zh ong1 y v2 AA ao2 d ao4 sh ir2 d ian3	[2, 2, 2, 2, 2, 2]	终于熬到十点
+clip_010.wav	y ve4 g u3 zh ir4 w ei4 h un1 .	[2, 2, 2, 2, 2, 1]	越谷治未婚.
+clip_011.wav	d ong1 d e2 g uo2 j ia1 n an2 z i03 l an2 q iu2 d ui4 sh ir4 d ong1 d e2 d e5 g uo2 j ia1 n an2 z i03 l an2 q iu2 d ui4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	东德国家男子篮球队是东德的国家男子篮球队.
+clip_012.wav	m u3 w ang1 sh ir4 .	[2, 2, 2, 1]	母汪氏.
+clip_013.wav	c i03 sh ir2 b u4 d an1 h ai2 sh ir4 x i1 z ang4 d e5 b ian1 ch ui2 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	此时不丹还是西藏的边陲.
+clip_014.wav	z ai4 ch ang2 zh ou1 d u2 x iao3 x ve2 .	[2, 2, 2, 2, 2, 2, 1]	在常州读小学.
+clip_015.wav	y i4 y v2 m ei2 t i3 d e5 d ian4 sh ir4 zh uan1 t i2 zh ong1 h uo4 d e5 d ang1 j i4 l ian2 x v4 j v4 d i4 y i1 w ei4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	亦于媒体的电视专题中获得当季连续剧第一位.
+clip_016.wav	s u4 p an1 d e5 sh ir4 m ou3 x ie1 t ai4 g uo2 x ve2 zh e3 x van1 ch eng1 c eng2 j ing1 j ian4 l i4 z ai4 q i2 zh ong1 b u4 d e5 g u3 g uo2 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	素攀地是某些泰国学者宣称曾经建立在其中部的古国.
+clip_017.wav	k a3 l ei2 l i4 AA a1 s u1 w ei2 AA ai1 sh e4 h ui4 zh u3 y i4 z i04 zh ir4 g ong4 h e2 g uo2 g uo2 q i2 sh ang4 d e5 w en2 z i04 b ei4 g eng1 g ai3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	卡累利阿苏维埃社会主义自治共和国国旗上的文字被更改.
+clip_018.wav	q ing2 w o3 q v4 b ai3 y van2 sh ang1 d ian4 m ai3	[2, 2, 2, 2, 2, 2, 2, 2]	请我去百元商店买
+clip_019.wav	q ing1 d ai4 k ang1 x i1 EE er4 sh ir2 n ian2 y E3 c eng2 y ou3 g uo5 sh ou4 s un3 h e2 x iu1 f u4 j i4 l u4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	清代康熙二十年也曾有过受损和修复纪录.
+clip_020.wav	t ang2 d ai4 sh uo4 f ang1 r en2 .	[2, 2, 2, 2, 2, 1]	唐代朔方人.
+clip_021.wav	g an4 y van2 ch u1 n ian2 f u4 g ai3 zh ir4 w ei2 sh en1 zh ou1 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	干元初年复改置为深州.
+clip_022.wav	zh e4 y in3 zh ir4 h ou4 l ai2 y i1 AA a1 s ong4 ch eng2 AA a1 g e2 h ao4 zh ir1 l i4 x ian3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	这引致后来伊阿宋乘阿格号之历险.
+clip_023.wav	p a4 n i2 s i01 b ei4 d ao3 sh ang5 d e5 r en2 m en5 ch eng1 z uo4 t ian1 sh ir3 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	帕妮丝被岛上的人们称作天使.
+clip_024.wav	l i3 l un4 d e2 d ao4 d e5 d a2 AA an4 b i4 x v1 f u2 h e2 sh ir2 y En4 c e4 l iang2 d e5 sh u4 j v4 .	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]	理论得到的答案必须符合实验测量的数据.

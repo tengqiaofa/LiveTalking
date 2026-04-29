@@ -1,0 +1,218 @@
+[
+  {
+    "clip_id": "clip_001",
+    "sentence": "色萨利。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_0.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_001.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_001.wav"
+  },
+  {
+    "clip_id": "clip_002",
+    "sentence": "泉州市人民代表大会是泉州市的最高权力机关。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_002.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_002.wav"
+  },
+  {
+    "clip_id": "clip_003",
+    "sentence": "巴拉聚克人口变化图示",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_003.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_003.wav"
+  },
+  {
+    "clip_id": "clip_004",
+    "sentence": "鲁瓦昂地区圣洛朗。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_1.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_004.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_004.wav"
+  },
+  {
+    "clip_id": "clip_005",
+    "sentence": "作自己该做的事",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_10.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_005.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_005.wav"
+  },
+  {
+    "clip_id": "clip_006",
+    "sentence": "谭纶对军事甚有研究。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_10.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_006.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_006.wav"
+  },
+  {
+    "clip_id": "clip_007",
+    "sentence": "尽管另外一个成功的原因是对东德年轻人的系统培养。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_007.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_007.wav"
+  },
+  {
+    "clip_id": "clip_008",
+    "sentence": "马来西亚华人称国花为大红花。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_008.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_008.wav"
+  },
+  {
+    "clip_id": "clip_009",
+    "sentence": "同名评剧电视剧",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_009.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_009.wav"
+  },
+  {
+    "clip_id": "clip_010",
+    "sentence": "工人革命党是秘鲁的一个托洛茨基主义政党。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_11.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_010.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_010.wav"
+  },
+  {
+    "clip_id": "clip_011",
+    "sentence": "王袭人。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_12.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_011.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_011.wav"
+  },
+  {
+    "clip_id": "clip_012",
+    "sentence": "胡瑞荃中华人民共和国证券业的早期开拓者。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_12.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_012.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_012.wav"
+  },
+  {
+    "clip_id": "clip_013",
+    "sentence": "奥克兰大学是位于美国密歇根州奥克兰县奥本山和罗切斯特山的一所公立研究型大学。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_12.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_013.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_013.wav"
+  },
+  {
+    "clip_id": "clip_014",
+    "sentence": "位于港町里达鲁旦特与母亲以贩卖村落特产之花封药为生。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_13.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_014.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_014.wav"
+  },
+  {
+    "clip_id": "clip_015",
+    "sentence": "现在典藏于日本水户市的彰考馆德川博物馆。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_13.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_015.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_015.wav"
+  },
+  {
+    "clip_id": "clip_016",
+    "sentence": "拿起一些旧衣开始缝补",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_13.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_016.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_016.wav"
+  },
+  {
+    "clip_id": "clip_017",
+    "sentence": "但更新的模型以电容式触摸屏为特色。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_017.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_017.wav"
+  },
+  {
+    "clip_id": "clip_018",
+    "sentence": "在这里自由电子的数量足以影响电波的传播。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_018.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_018.wav"
+  },
+  {
+    "clip_id": "clip_019",
+    "sentence": "埃贝尔桥人口变化图示",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_14.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_019.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_019.wav"
+  },
+  {
+    "clip_id": "clip_020",
+    "sentence": "到了二十岁时便离开山中。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_15.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_020.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_020.wav"
+  },
+  {
+    "clip_id": "clip_021",
+    "sentence": "该频道在乌克兰及摩尔多瓦被禁止收看。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_021.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_021.wav"
+  },
+  {
+    "clip_id": "clip_022",
+    "sentence": "看台亦是电视录影室及球赛评述室的所在地。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_022.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_022.wav"
+  },
+  {
+    "clip_id": "clip_023",
+    "sentence": "皮肤亦因不正常的角质而缺乏防水功能。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_16.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_023.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_023.wav"
+  },
+  {
+    "clip_id": "clip_024",
+    "sentence": "由日本珍珠加工界元老藤堂安家创办。",
+    "gender": "female",
+    "age": "fourties",
+    "source_file": "train_18.parquet",
+    "raw_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\raw\\clip_024.mp3",
+    "wav_path": "D:\\digital-human-livestream\\external-work\\LiveTalkingMain\\tts\\voice_profiles\\profiles\\female_default\\dataset\\wav32k\\clip_024.wav"
+  }
+]

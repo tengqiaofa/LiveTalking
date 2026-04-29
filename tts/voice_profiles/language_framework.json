@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "training_engine_default": "gpt-sovits",
+  "model_engines": [
+    {
+      "id": "gpt_sovits",
+      "display_name": "GPT-SoVITS"
+    },
+    {
+      "id": "cosyvoice",
+      "display_name": "CosyVoice"
+    },
+    {
+      "id": "xtts",
+      "display_name": "XTTS"
+    },
+    {
+      "id": "indextts2",
+      "display_name": "IndexTTS2"
+    }
+  ],
+  "languages": [
+    {
+      "id": "zh",
+      "display_name": "中文",
+      "short_name": "中",
+      "status": "active",
+      "library_dir": "中文",
+      "tts_language": "zh",
+      "voices": [
+        {
+          "profile_id": "female_default",
+          "gender": "female",
+          "runtime_display_name": "默认-中文-女",
+          "library_display_name": "女音色-中（中文）"
+        },
+        {
+          "profile_id": "male_default",
+          "gender": "male",
+          "runtime_display_name": "默认-中文-男",
+          "library_display_name": "男音色-中（中文）"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "display_name": "英文",
+      "short_name": "英",
+      "status": "active",
+      "library_dir": "英文",
+      "tts_language": "en",
+      "voices": [
+        {
+          "profile_id": "female_en_default",
+          "gender": "female",
+          "runtime_display_name": "默认-英文-女",
+          "library_display_name": "女音色-英（英文）"
+        },
+        {
+          "profile_id": "male_en_default",
+          "gender": "male",
+          "runtime_display_name": "默认-英文-男",
+          "library_display_name": "男音色-英（英文）"
+        }
+      ]
+    },
+    {
+      "id": "ja",
+      "display_name": "日语",
+      "short_name": "日",
+      "status": "planned",
+      "library_dir": "日语",
+      "tts_language": "ja",
+      "voices": [
+        {
+          "profile_id": "female_ja_default",
+          "gender": "female",
+          "runtime_display_name": "默认-日语-女",
+          "library_display_name": "女音色-日（日语）"
+        },
+        {
+          "profile_id": "male_ja_default",
+          "gender": "male",
+          "runtime_display_name": "默认-日语-男",
+          "library_display_name": "男音色-日（日语）"
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "display_name": "韩语",
+      "short_name": "韩",
+      "status": "planned",
+      "library_dir": "韩语",
+      "tts_language": "ko",
+      "voices": [
+        {
+          "profile_id": "female_ko_default",
+          "gender": "female",
+          "runtime_display_name": "默认-韩语-女",
+          "library_display_name": "女音色-韩（韩语）"
+        },
+        {
+          "profile_id": "male_ko_default",
+          "gender": "male",
+          "runtime_display_name": "默认-韩语-男",
+          "library_display_name": "男音色-韩（韩语）"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "display_name": "西班牙语",
+      "short_name": "西",
+      "status": "planned",
+      "library_dir": "西班牙语",
+      "tts_language": "es",
+      "voices": [
+        {
+          "profile_id": "female_es_default",
+          "gender": "female",
+          "runtime_display_name": "默认-西班牙语-女",
+          "library_display_name": "女音色-西（西班牙语）"
+        },
+        {
+          "profile_id": "male_es_default",
+          "gender": "male",
+          "runtime_display_name": "默认-西班牙语-男",
+          "library_display_name": "男音色-西（西班牙语）"
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "display_name": "法语",
+      "short_name": "法",
+      "status": "planned",
+      "library_dir": "法语",
+      "tts_language": "fr",
+      "voices": [
+        {
+          "profile_id": "female_fr_default",
+          "gender": "female",
+          "runtime_display_name": "默认-法语-女",
+          "library_display_name": "女音色-法（法语）"
+        },
+        {
+          "profile_id": "male_fr_default",
+          "gender": "male",
+          "runtime_display_name": "默认-法语-男",
+          "library_display_name": "男音色-法（法语）"
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "display_name": "德语",
+      "short_name": "德",
+      "status": "planned",
+      "library_dir": "德语",
+      "tts_language": "de",
+      "voices": [
+        {
+          "profile_id": "female_de_default",
+          "gender": "female",
+          "runtime_display_name": "默认-德语-女",
+          "library_display_name": "女音色-德（德语）"
+        },
+        {
+          "profile_id": "male_de_default",
+          "gender": "male",
+          "runtime_display_name": "默认-德语-男",
+          "library_display_name": "男音色-德（德语）"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "display_name": "阿拉伯语",
+      "short_name": "阿",
+      "status": "planned",
+      "library_dir": "阿拉伯语",
+      "tts_language": "ar",
+      "voices": [
+        {
+          "profile_id": "female_ar_default",
+          "gender": "female",
+          "runtime_display_name": "默认-阿拉伯语-女",
+          "library_display_name": "女音色-阿（阿拉伯语）"
+        },
+        {
+          "profile_id": "male_ar_default",
+          "gender": "male",
+          "runtime_display_name": "默认-阿拉伯语-男",
+          "library_display_name": "男音色-阿（阿拉伯语）"
+        }
+      ]
+    }
+  ]
+}

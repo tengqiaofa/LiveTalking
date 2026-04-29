@@ -1,0 +1,20 @@
+{
+  "profile_id": "male_ja_default",
+  "runtime_display_name": "默认-日语-男",
+  "language": {
+    "code": "ja",
+    "name": "日语",
+    "tts_language": "ja"
+  },
+  "gender": "male",
+  "status": "planned",
+  "training_engine": "gpt-sovits",
+  "recommended_reference_files": [
+    "reference/ref.wav",
+    "reference/ref.txt"
+  ],
+  "recommended_inference_files": [
+    "reference/inference_ref.wav",
+    "reference/inference_ref.txt"
+  ]
+}

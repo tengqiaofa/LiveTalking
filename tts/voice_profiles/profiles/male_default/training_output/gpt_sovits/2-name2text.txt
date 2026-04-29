@@ -1,0 +1,11 @@
+clip_001.wav	ch en2 m o4 l i3 d e5 y v4 j ian4	[2, 2, 2, 2, 2, 2]	沉默里的遇见
+clip_002.wav	ch eng2 w u4 m an4 g uo4 q ing1 sh ir2 b ai2 l u4 sh ir2 w o2 z ong3 AA ai4 c ai3 zh e5 l u4 sh ui3 q v4 x iang4 k ou3 d e5 l ao3 h uai2 sh u4 x ia5	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	成物漫过青石白鹿石我总爱踩著鹿水去巷口的老怀树下
+clip_003.wav	d eng3 d i5 y v2 l v3 y ang2 g uang1	[2, 2, 2, 2, 2, 2]	等地与旅阳光
+clip_004.wav	h uai2 sh u1 y E4 sh ang4 d e5 w u4 zh u1 zh ui1 zh e5 z uo2 y E4 d e5 y ve4 g uang1	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	怀疏夜上的雾珠追著昨夜的月光
+clip_005.wav	f eng1 y i4 ch ui1 j iu4 g un3 l uo4 z ai4 sh ou3 b ei4 sh ang5	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	风一吹就滚落在手背上
+clip_006.wav	l iang2 d e5 x iang4 sh ei2 m ei2 sh uo1 ch u1 k ou3 d e5 w en1 r ou2	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	凉得像谁没说出口的温柔
+clip_007.wav	m ai4 d ou4 j iang1 d e5 AA a1 p o2 t ui1 zh e5 m u4 ch e1 c ong2 w u4 l i3 l ai2	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	卖豆浆的阿婆推着木车从物里来
+clip_008.wav	t ong2 l ing3 d ing1 d ang1 y i4 sh eng1	[2, 2, 2, 2, 2, 2]	统领叮当一声
+clip_009.wav	b ian4 zh uang4 s ui4 l e5 m an3 x iang4 d e5 m eng2 l ong2	[2, 2, 2, 2, 2, 2, 2, 2, 2]	变状碎了满像的萌龙
+clip_010.wav	ch e1 t i1 l i3 d e5 r e4 q i4 g uo3 zh e5 h uang2 d ou4 x iang1	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	车梯里的热气裹着黄豆香
+clip_011.wav	z ai4 w ei1 l iang2 d e5 k ong1 q i4 l i3 m an4 ch eng2 y i2 p ian4 n uan3 y vn2	[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]	在微凉的空气里慢成一片暖云
