@@ -1,8 +1,8 @@
-<!--
-  这是最基础的 WebRTC 演示页：
-  1. 先点击 Start 建立 WebRTC 连接并拿到 sessionid；
-  2. 再把文本通过 /human 接口发给后端；
-  3. 后端会驱动数字人生成音视频，并通过 WebRTC 回传到本页。
+﻿<!--
+  杩欐槸鏈€鍩虹鐨?WebRTC 婕旂ず椤碉細
+  1. 鍏堢偣鍑?Start 寤虹珛 WebRTC 杩炴帴骞舵嬁鍒?sessionid锛?
+  2. 鍐嶆妸鏂囨湰閫氳繃 /human 鎺ュ彛鍙戠粰鍚庣锛?
+  3. 鍚庣浼氶┍鍔ㄦ暟瀛椾汉鐢熸垚闊宠棰戯紝骞堕€氳繃 WebRTC 鍥炰紶鍒版湰椤点€?
 -->
 <!DOCTYPE html>
 <html>
@@ -141,7 +141,7 @@
         finalVoices.forEach(function(voice) {
           var label = voice.display_name || voice.id;
           if (voice.trained_ready) {
-            label += '（训练音色）';
+            label += '锛堣缁冮煶鑹诧級';
           }
           $select.append(
             $('<option></option>')
@@ -214,7 +214,7 @@
 	  });
 
     $('#btn_start_record').click(function() {
-        // 开始录制
+        // 寮€濮嬪綍鍒?
         console.log('Starting recording...');
         fetch('/record', {
             body: JSON.stringify({
@@ -240,7 +240,7 @@
     });
 
     $('#btn_stop_record').click(function() {
-        // 结束录制
+        // 缁撴潫褰曞埗
         console.log('Stopping recording...');
         fetch('/record', {
             body: JSON.stringify({
@@ -266,7 +266,7 @@
     });
 
     // $('#btn_download').click(function() {
-    //     // 下载视频文件
+    //     // 涓嬭浇瑙嗛鏂囦欢
     //     console.log('Downloading video...');
     //     fetch('/record_lasted.mp4', {
     //         method: 'GET'
@@ -277,17 +277,17 @@
     //             throw new Error('Failed to download the video.');
     //         }
     //     }).then(function(blob) {
-    //         // 创建一个 Blob 对象
+    //         // 鍒涘缓涓€涓?Blob 瀵硅薄
     //         const url = window.URL.createObjectURL(blob);
-    //         // 创建一个隐藏的可下载链接
+    //         // 鍒涘缓涓€涓殣钘忕殑鍙笅杞介摼鎺?
     //         const a = document.createElement('a');
     //         a.style.display = 'none';
     //         a.href = url;
     //         a.download = 'record_lasted.mp4';
     //         document.body.appendChild(a);
-    //         // 触发下载
+    //         // 瑙﹀彂涓嬭浇
     //         a.click();
-    //         // 清理
+    //         // 娓呯悊
     //         window.URL.revokeObjectURL(url);
     //         document.body.removeChild(a);
     //         console.log('Video downloaded successfully.');
@@ -301,3 +301,4 @@
   
 </script>
 </html>
+
